@@ -43,15 +43,15 @@ Los cinco integrantes tienen commits propios en el informe, de modo que todos pa
 
 Para la entrega AV2 el informe siguió elaborándose bajo GitFlow, con una rama personal `feature/<nombre>` por integrante integrada mediante Pull Request. En esta entrega se agregaron el Sprint 3 (sección 5.2.3), las Validation Interviews (sección 5.3), el Video About-the-Product (sección 5.4) y el Video About-The-Team, y se corrigieron los artefactos de entregas anteriores, como el Sprint Planning y el Sprint Backlog del Sprint 2, lo que se refleja en la versión 1.1.0 del Registro de Versiones del Informe.
 
-El siguiente cuadro resume los commits propios (sin commits de fusión) registrados en todas las ramas del repositorio a la fecha de esta entrega. Los conteos difieren de los del cuadro de TB1 porque aquí se excluyen los commits de fusión; cada integrante figura con todos los usuarios y correos con los que hizo commits.
+El siguiente cuadro resume los commits propios (sin commits de fusión) registrados en todas las ramas del repositorio al 14 de noviembre de 2026. Los conteos difieren de los del cuadro de TB1 porque aquí se excluyen los commits de fusión; cada integrante figura con todos los usuarios y correos con los que hizo commits.
 
 | Integrante | Usuario de GitHub | Commits | Rama de trabajo |
 |---|---|---|---|
-| Lopez, Leonardo | `LeonardoLopez138` / `Deiko-138` | 53 | `feature/leonardo` |
-| Apaza Bocanegra, Elizabeth | `ApazaEN` | 40 | `feature/Apaza` |
-| Ramos Cerdán, Elías | `eliocerdan` | 35 | `feature/Ramos` |
-| Sandoval Cueto, Fabián | `FabianSandovalCueto` / `JFabianSandoval` | 23 | `feature/Sandoval` |
-| Cárdenas Huaman, Mathias | `Usuario353` | 20 | `feature/Cardenas` |
+| Lopez, Leonardo | `LeonardoLopez138` / `Deiko-138` | 59 | `feature/leonardo` |
+| Apaza Bocanegra, Elizabeth | `ApazaEN` | 48 | `feature/Apaza` |
+| Ramos Cerdán, Elías | `eliocerdan` | 43 | `feature/Ramos` |
+| Cárdenas Huaman, Mathias | `Usuario353` | 30 | `feature/Cardenas` |
+| Sandoval Cueto, Fabián | `FabianSandovalCueto` / `JFabianSandoval` | 24 | `feature/Sandoval` |
 
 Los cinco integrantes tienen commits propios en el informe, de modo que todos participaron en su elaboración.
 
@@ -67,15 +67,15 @@ Al 14 de noviembre de 2026, el repositorio `vigia-report` registra 24 Pull Reque
 
 ### TB2
 
-Para la entrega TB2 el informe siguió elaborándose bajo GitFlow, con ramas por tema (`docs/*`) integradas a `develop` mediante Pull Request y commits de corrección y consolidación sobre `develop`. En esta entrega se agregaron el Sprint 4 (sección 5.2.4), la actualización de las Validation Interviews, la evaluación heurística, los wireflows por rol y las conclusiones finales, además de la presentación TB2 y la evidencia de recepción, lo que se refleja en la versión 2.0.0 del Registro de Versiones del Informe.
+Para la entrega TB2 el informe siguió elaborándose bajo GitFlow, con ramas por tema (`docs/*`) integradas a `develop` mediante Pull Request y commits de corrección y consolidación sobre `develop`. En esta entrega se agregaron el Sprint 4 (sección 5.2.4), la actualización de las Validation Interviews, la evaluación heurística, los wireflows por rol y las conclusiones finales, además de la presentación TB2 y la evidencia de recepción, lo que se refleja en el Registro de Versiones del Informe.
 
-El siguiente cuadro resume los commits propios (sin commits de fusión) registrados en todas las ramas del repositorio al 28 de noviembre de 2026, antes de la consolidación final: los del periodo del Sprint 4 (desde el 15 de noviembre) y el acumulado del proyecto.
+El siguiente cuadro resume los commits propios (sin commits de fusión) registrados en todas las ramas del repositorio al 29 de noviembre de 2026, antes de la consolidación final: los del periodo del Sprint 4 (desde el 15 de noviembre) y el acumulado del proyecto.
 
 | Integrante | Usuario de GitHub | Commits desde el 15/11 | Commits acumulados | Aportes al informe en el periodo |
 |---|---|---|---|---|
-| Lopez, Leonardo | `LeonardoLopez138` / `Deiko-138` | 7 | 66 | Correcciones de la entrega AV2, anexo de evidencias, videos del Sprint 3 e integración de ramas |
+| Lopez, Leonardo | `LeonardoLopez138` / `Deiko-138` | 13 | 72 | Correcciones de la entrega AV2, anexo de evidencias, videos del Sprint 3, integración de ramas, Student Outcome, Collaboration Insights, evidencia del Sprint 4, reporte de participación y exportación del informe TB2 |
 | Cárdenas Huaman, Mathias Andree | `Usuario353` | 7 | 37 | Planificación del Sprint 4, wireflows, validación, heurísticas, conclusiones, evidencia de recepción y presentación TB2 |
-| Ramos Cerdán, Elías Daniel | `eliocerdan` | 0 | 43 | Sin commits en el informe al corte |
+| Ramos Cerdán, Elías Daniel | `eliocerdan` | 7 | 50 | Sprint Goals 3 y 4, enlaces de videos de entrevistas, Registro de Versiones, bibliografía y anexos de videos |
 | Sandoval Cueto, Fabián Jesus | `FabianSandovalCueto` / `JFabianSandoval` | 0 | 24 | Sin commits en el informe al corte |
 | Apaza Bocanegra, Elizabeth Noelia | `ApazaEN` | 0 | 48 | Sin asignación operativa en el Sprint 4 |
 
@@ -85,8 +85,10 @@ Entre el 15 y el 28 de noviembre se fusionaron en `vigia-report` 7 Pull Requests
 
 ![Pull Requests de TB2 fusionados en vigia-report](../../assets/chapther-5/inshiths/tb2-report-pulls.png)
 
-**Figura 5.** Fragmento del historial de commits de `vigia-report` (rama `develop`) del 15 al 28 de noviembre de 2026.
+**Figura 5.** Fragmentos del historial de commits de `vigia-report` (rama `develop`) del 15 al 29 de noviembre de 2026.
 
 ![Historial de commits de TB2 de vigia-report](../../assets/chapther-5/inshiths/tb2-report-commits.png)
+
+![Historial de commits de vigia-report del 29 de noviembre de 2026](../../assets/chapther-5/inshiths/tb2-report-commits-2911.jpg)
 
 🟢 **Pendiente:** actualizar el cuadro y las capturas al cierre de la entrega, cuando se integren los aportes de las tasks `S4-08` a `S4-10` y `S4-16` a `S4-18`.
