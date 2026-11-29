@@ -305,6 +305,12 @@ El objetivo de esta sección es resumir las modificaciones relevantes que se rea
       <td>Leonardo López</td>
       <td>Revisión de la entrega AV2: integración a <em>develop</em> de las ramas pendientes (anexo de evidencias en OneDrive, capturas de entrevistas y wireflows), corrección de la pauta del Video About-The-Team y de la ficha del Video About-the-Product, fecha de la entrevista de Needfinding de Owen Aguirre, video de navegación del Sprint 3 (sección 5.2.3.5), enlaces de Microsoft Stream de los videos del Sprint 3 y adición del Anexo B.</td>
     </tr>
+    <tr>
+      <td>2.0.0</td>
+      <td>2026-11-28</td>
+      <td>Leonardo López</td>
+      <td>Entrega TB2: adición del Sprint 4 (5.2.4), actualización de wireflows, Validation Interviews, evaluación heurística y Conclusiones; Student Outcome y Collaboration Insights de TB2, evidencia de desarrollo y colaboración con corte al 28/11/2026 y fila de TB2 en el Anexo A.</td>
+    </tr>
   </tbody>
 </table>
 
@@ -376,6 +382,32 @@ Al 14 de noviembre de 2026, el repositorio `vigia-report` registra 24 Pull Reque
 **Figura 3.** Historial de commits de `vigia-report` (rama `develop`) del 30 de octubre al 14 de noviembre de 2026.
 
 ![Historial de commits de vigia-report](../../assets/chapther-5/inshiths/av2-report-commits.jpg)
+
+### TB2
+
+Para la entrega TB2 el informe siguió elaborándose bajo GitFlow, con ramas por tema (`docs/*`) integradas a `develop` mediante Pull Request y commits de corrección y consolidación sobre `develop`. En esta entrega se agregaron el Sprint 4 (sección 5.2.4), la actualización de las Validation Interviews, la evaluación heurística, los wireflows por rol y las conclusiones finales, además de la presentación TB2 y la evidencia de recepción, lo que se refleja en la versión 2.0.0 del Registro de Versiones del Informe.
+
+El siguiente cuadro resume los commits propios (sin commits de fusión) registrados en todas las ramas del repositorio al 28 de noviembre de 2026, antes de la consolidación final: los del periodo del Sprint 4 (desde el 15 de noviembre) y el acumulado del proyecto.
+
+| Integrante | Usuario de GitHub | Commits desde el 15/11 | Commits acumulados | Aportes al informe en el periodo |
+|---|---|---|---|---|
+| Lopez, Leonardo | `LeonardoLopez138` / `Deiko-138` | 7 | 66 | Correcciones de la entrega AV2, anexo de evidencias, videos del Sprint 3 e integración de ramas |
+| Cárdenas Huaman, Mathias Andree | `Usuario353` | 7 | 37 | Planificación del Sprint 4, wireflows, validación, heurísticas, conclusiones, evidencia de recepción y presentación TB2 |
+| Ramos Cerdán, Elías Daniel | `eliocerdan` | 0 | 43 | Sin commits en el informe al corte |
+| Sandoval Cueto, Fabián Jesus | `FabianSandovalCueto` / `JFabianSandoval` | 0 | 24 | Sin commits en el informe al corte |
+| Apaza Bocanegra, Elizabeth Noelia | `ApazaEN` | 0 | 48 | Sin asignación operativa en el Sprint 4 |
+
+Entre el 15 y el 28 de noviembre se fusionaron en `vigia-report` 7 Pull Requests (#29 a #35). Los analíticos de colaboración de la implementación del Sprint 4 se presentan en la sección 5.2.4.8.
+
+**Figura 4.** Pull Requests fusionados en `vigia-report` desde el 15 de noviembre de 2026.
+
+![Pull Requests de TB2 fusionados en vigia-report](../../assets/chapther-5/inshiths/tb2-report-pulls.png)
+
+**Figura 5.** Fragmento del historial de commits de `vigia-report` (rama `develop`) del 15 al 28 de noviembre de 2026.
+
+![Historial de commits de TB2 de vigia-report](../../assets/chapther-5/inshiths/tb2-report-commits.png)
+
+🟢 **Pendiente:** actualizar el cuadro y las capturas al cierre de la entrega, cuando se integren los aportes de las tasks `S4-08` a `S4-10` y `S4-16` a `S4-18`.
 
 <div style="page-break-after: always;"></div>
 
@@ -527,30 +559,35 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <br><em>— AV1:</em> Coordinó la definición de la arquitectura de la solución y organizó la integración del trabajo del equipo en el repositorio, revisando y aprobando los Pull Requests #7, #8, #9 y #10 hacia la rama develop.
             <br><em>— TB1:</em> Lideró la reestructuración de la arquitectura asumiendo la totalidad del C4 Model y el diseño de la base de datos simulada mediante JSON Server. Además, coordinó proactivamente la reasignación de los Bounded Contexts en el desarrollo del frontend para evitar bloqueos en el equipo.
             <br><em>— AV2:</em> Lideró el Bounded Context Transit Traceability del RESTful API (ruta, desvíos, alertas y controlador) y organizó la integración de las ramas por Bounded Context hacia la rama <code>develop</code>.
+            <br><em>— TB2:</em> Lideró en el API y en la Web Application los Bounded Contexts Fleet &amp; Device Registry y Transit Traceability (invariantes de flota y geocercas, salida autorizada y seguimiento GPS ordenado), además de la integración, la regresión por roles y la documentación con Scalar.
           </li>
           <br>
           <li><strong>Lopez, Leonardo</strong>
             <br><em>— AV1:</em> Lideró la configuración del control de versiones mediante GitFlow y ramas por integrante, además del despliegue del Landing Page. Asimismo, coordinó la redacción y consistencia del informe entre capítulos.
             <br><em>— TB1:</em> Asumió el liderazgo en la gestión del ciclo de vida del desarrollo, documentando la configuración del software y planificando los Sprints en el Capítulo V. Guio la consolidación de requisitos corrigiendo el Product Backlog y refinando el análisis del Needfinding.
             <br><em>— AV2:</em> Lideró el Bounded Context Order Management & Dispatch del RESTful API (pedidos y despachos) y la documentación del Sprint 3: planificación, Sprint Backlog, evidencias de desarrollo, servicios y despliegue.
+            <br><em>— TB2:</em> Lideró el Bounded Context Order Management &amp; Dispatch en el API y en la Web Application (pedidos del residente, pesaje neto con tolerancia y guía de despacho que autoriza la salida) y asumió la corrección de la entrega AV2, la integración de ramas y la consolidación del informe.
           </li>
           <br>
           <li><strong>Ramos Cerdán, Elías Daniel</strong>
             <br><em>— AV1:</em> Lideró el desarrollo del diseño UX/UI correspondiente a la Landing Page y a la Web Application, elaborando wireframes, mock-ups, User Flow Diagrams y el prototipo de navegación. Además, mantuvo la consistencia visual entre las diferentes vistas y roles considerados para Vigía.
             <br><em>— TB1:</em> Lideró la estandarización de la experiencia de usuario, traduciendo al inglés y actualizando los mock-ups separados por roles específicos. Dirigió la compilación final del reporte en la rama <code>main</code>, la elaboración de diapositivas y la documentación de Performance.
             <br><em>— AV2:</em> Lideró el desarrollo backend del Bounded Context Discrepancy &amp; Evidence Management en el RESTful API (gestión de casos, línea de tiempo cronológica, determinación de responsabilidad, cierre y restauración de <code>AppDbContext</code> para destrabar la integración).
+            <br><em>— TB2:</em> Lideró el Bounded Context Discrepancy &amp; Evidence Management en el API y en la Web Application (fotografías protegidas de evidencia, autorización de casos y vínculos con la recepción) y las mejoras de idioma y accesibilidad por teclado; tiene a cargo los videos finales y la coordinación de la exposición.
           </li>
           <br>
           <li><strong>Cardenas Huaman, Mathias Andree</strong>
             <br><em>— AV1:</em> Guio al equipo en la formulación de las hipótesis de valor y coordinó la estructuración del Lean UX Canvas para alinear la visión del negocio con métricas de éxito medibles. Asimismo, asumió el liderazgo técnico en el diseño orientado a objetos, definiendo los agregados, entidades y contratos de dominio en UML para cada Bounded Context en estrecha coordinación con sus compañeros.
             <br><em>— TB1:</em> Lideró el alineamiento de la visión del producto corrigiendo, estructurando y traduciendo los Hypothesis Statements del Lean UX para enfocarlos en metas reales de un negocio emergente.
             <br><em>— AV2:</em> Lideró el desarrollo backend del Bounded Context Site Reception &amp; Verification en el RESTful API (agregado <code>Reception</code> con reglas de EventStorming, command/query handlers, persistencia con Entity Framework Core, <code>ReceptionsController</code> y datos semilla), además de estructurar el Sprint 3 y Validation Interviews en el informe.
+            <br><em>— TB2:</em> Lideró el Bounded Context Site Reception &amp; Verification en el API y en la Web Application, la planificación del Sprint 4 (Sprint Planning, matriz LACX y Sprint Backlog), la actualización de wireflows y usabilidad y la presentación final.
           </li>
           <br>
           <li><strong>Apaza Bocanegra, Elizabeth Noelia</strong>
             <br><em>— AV1:</em> Contribuyó al análisis inicial del proyecto desarrollando la sección de Antecedentes y problemática, así como los Lean UX Problem Statements. Con este aporte, facilitó que el equipo tuviera un marco de referencia claro sobre el contexto y las necesidades de los usuarios para alinear el diseño de la solución.
             <br><em>— TB1:</em> Lideró la validación continua del problema en campo, incorporando, documentando y analizando demográficamente nuevas entrevistas para asegurar que los artefactos de diseño respondan fielmente a los usuarios objetivo.
             <br><em>— AV2:</em> Lideró el desarrollo backend del Bounded Context Fleet &amp; Device Registry en el RESTful API (agregados de vehículos y geocercas, servicios, repositorios con Entity Framework Core, controladores REST y documentación OpenAPI), y continuó el registro de entrevistas de validación en el informe.
+            <br><em>— TB2:</em> Sin asignación operativa en el Sprint 4; se conservan sus aportes de AV1, TB1 y AV2.
           </li>
         </ul>
       </td>
@@ -558,6 +595,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
         <p><strong>AV1:</strong> Como equipo, demostramos un liderazgo compartido al asumir responsabilidades en diferentes áreas del proyecto según nuestras fortalezas. Distribuimos el liderazgo entre la arquitectura de la solución, el control de versiones, el diseño UX/UI, la investigación, Lean UX y el modelado orientado a objetos. Esta organización permitió que cada integrante aportara desde su especialidad y que las decisiones tomadas en una sección se mantuvieran relacionadas con el resto del proyecto. De esta manera, logramos avanzar de forma conjunta manteniendo coherencia entre el problema identificado, los requisitos, el diseño y la solución propuesta.</p>
         <p><strong>TB1:</strong> Como equipo, demostramos un liderazgo compartido y adaptativo al asumir responsabilidades críticas en la fase de desarrollo frontend. Distribuimos el liderazgo técnico y organizativo: la reestructuración arquitectónica, la gestión de sprints, la estandarización de UI, el alineamiento estratégico del Lean UX y la investigación continua. Esta agilidad nos permitió redistribuir tareas de programación frente a bloqueos y avanzar de forma cohesionada, manteniendo la coherencia entre la codificación de los Bounded Contexts y la documentación exigida.</p>
         <p><strong>AV2:</strong> Como equipo, mantuvimos el liderazgo compartido al dividir el RESTful API por Bounded Context y asignar un líder a cada uno, con una rama <code>feature/*</code> propia. Esta división nos permitió avanzar en paralelo con una estructura común de capas y mantener el vocabulario del dominio acordado en el Capítulo II. Reconocemos que la carga fue desigual entre los integrantes, por lo que en el siguiente Sprint conviene balancear mejor las tasks de integración con el frontend.</p>
+        <p><strong>TB2:</strong> Como equipo, reorganizamos el liderazgo entre los cuatro integrantes activos: cada uno condujo su Bounded Context en el API y en la Web Application, y repartimos la integración, la planificación, la usabilidad, el informe y los videos mediante una matriz de liderazgo y colaboración (sección 5.2.4.2). Acordar contratos entre contextos nos permitió trabajar en paralelo, incluso en horarios y equipos distintos.</p>
       </td>
     </tr>
     <tr>
@@ -568,30 +606,35 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <br><em>— AV1:</em> Definió junto al equipo el alcance del Sprint 1, correspondiente al Landing Page, y el orden de prioridad del Product Backlog, asegurando que las tareas asignadas fueran claras para cada integrante.
             <br><em>— TB1:</em> Cumplió con el desarrollo frontend del Bounded Context de "Trazabilidad en Tránsito" tras un intercambio colaborativo de tareas con su compañero, y estableció exitosamente los datasets globales del proyecto para que todo el equipo pudiera consumir datos.
             <br><em>— AV2:</em> Cumplió su meta de endpoints de trazabilidad en tránsito en la rama <code>feature/transit-traceability</code>, con 11 commits integrados a <code>develop</code>.
+            <br><em>— TB2:</em> Integró a <code>develop</code> 16 commits del Sprint 4 (8 en el API y 8 en la Web Application), con los que dejó implementadas las historias TS-08 y US-06, en revisión al corte.
           </li>
           <br>
           <li><strong>Lopez, Leonardo</strong>
             <br><em>— AV1:</em> Documentó el Sprint Backlog y las evidencias de desarrollo, ejecución y despliegue del Sprint 1, dejando trazabilidad de las tareas cumplidas por el equipo.
             <br><em>— TB1:</em> Adaptándose ágilmente a la redistribución de tareas, completó la implementación frontend del Bounded Context "Gestión de Pedidos y Despacho", y alcanzó las metas de corrección estadística en el análisis de las entrevistas.
             <br><em>— AV2:</em> Cumplió su meta de pedidos y despachos en la rama <code>feature/Order-management-and-dispatch</code>, con 43 commits siguiendo Conventional Commits.
+            <br><em>— TB2:</em> Integró a <code>develop</code> 11 commits del Sprint 4 (5 en el API y 6 en la Web Application), con los que dejó implementadas la historia US-05 y la historia arrastrada TS-02, en revisión al corte, y registró 7 commits en el informe.
           </li>
           <br>
           <li><strong>Ramos Cerdán, Elías Daniel</strong>
             <br><em>— AV1:</em> Cumplió las actividades asignadas relacionadas con el Startup Profile, registro de entrevistas, diseño de la Landing Page, diseño de la Web Application, User Flow Diagrams y prototipado. Asimismo, trabajó mediante la rama feature/Ramos, registrando sus avances mediante commits y aportando progresivamente al informe del proyecto.
             <br><em>— TB1:</em> Logró los objetivos de codificación frontend implementando su Bounded Context asignado, "Gestión de Discrepancias y Evidencia", y garantizó la entrega a tiempo de los artefactos consolidando las versiones finales en el repositorio principal.
             <br><em>— AV2:</em> Cumplió con la implementación backend de Discrepancy &amp; Evidence Management en la rama <code>feature/discrepancy-and-evidence-management</code> con 25 commits, entregando a tiempo los endpoints de casos, responsabilidad, cierre y línea de tiempo para integrarse con la Web Application.
+            <br><em>— TB2:</em> Integró a <code>develop</code> 7 commits del Sprint 4 (3 en el API y 4 en la Web Application) para la historia US-10, en proceso al corte junto con los videos finales.
           </li>
           <br>
           <li><strong>Cardenas Huaman, Mathias Andree</strong>
             <br><em>— AV1:</em> Promovió la participación activa del grupo durante la ideación del Lean UX Canvas para integrar las diferentes perspectivas del equipo. Planificó y ejecutó a tiempo la elaboración de los diagramas de clases UML, descomponiendo el trabajo en entregables claros y asegurando que las clases modeladas respondieran a las historias de usuario y alcances del Sprint.
             <br><em>— TB1:</em> Alcanzó las metas de implementación frontend establecidas para el Bounded Context de "Recepción y Verificación en Obra", asegurando su correcta integración en el control de versiones dentro de los plazos.
             <br><em>— AV2:</em> Cumplió con la implementación backend de Site Reception &amp; Verification en la rama <code>feature/site-reception-and-verification</code> con 7 commits (incluyendo pruebas HTTP de integración y manejo de errores REST), y registró en el informe las entrevistas de validación del Segmento 1.
+            <br><em>— TB2:</em> Cumplió las historias US-09 y TS-04 e integró a <code>develop</code> 8 commits del Sprint 4 (3 en el API, 4 en la Web Application y 1 en el Landing Page), incluido el endpoint de contacto, además de 7 commits en el informe.
           </li>
           <br>
           <li><strong>Apaza Bocanegra, Elizabeth Noelia</strong>
             <br><em>— AV1:</em> Cumplió con las tareas de investigación y diseño establecidas, ejecutando dos entrevistas a usuarios objetivo para la validación del problema. Además, aportó al avance estructural y visual del proyecto elaborando los Web Applications Wireflow Diagrams y los wireframes correspondientes a la Web Application, logrando las metas asignadas para esta entrega.
             <br><em>— TB1:</em> Cumplió con el desarrollo del código frontend para el Bounded Context de "Registro de Flota y Dispositivos", y completó las metas de documentación subiendo la evidencia de investigación al repositorio centralizado.
             <br><em>— AV2:</em> Cumplió con la implementación backend de Fleet &amp; Device Registry en la rama <code>feature/fleet-and-device-registry</code> con 8 commits (incluyendo la verificación de endpoints y documentación OpenAPI), y completó el registro de entrevistas de validación en el informe.
+            <br><em>— TB2:</em> Sin tasks asignadas en el Sprint 4.
           </li>
         </ul>
       </td>
@@ -599,6 +642,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
         <p><strong>AV1:</strong> Como equipo, organizamos las actividades de la entrega mediante la distribución de responsabilidades y la definición de objetivos concretos para cada integrante. Cumplimos tareas relacionadas con investigación, entrevistas, planificación del Sprint, diseño UX/UI, wireframes, wireflows, prototipado, modelado UML, documentación y despliegue. Además, utilizamos GitFlow, ramas individuales, commits y Pull Requests para mantener trazabilidad sobre los avances realizados. La coordinación entre estas actividades permitió integrar los diferentes entregables y alcanzar los objetivos establecidos para el AV1 de manera ordenada y colaborativa.</p>
         <p><strong>TB1:</strong> Como equipo, organizamos las actividades de esta entrega dividiendo de manera equitativa la programación del frontend basada en Bounded Contexts independientes. Cumplimos con los objetivos de implementación mediante Vue/Vite, estructuramos bases de datos simuladas y ejecutamos correcciones sustanciales en la documentación. El uso riguroso de GitFlow, la comunicación en tiempo real para resolver dependencias y la disposición para intercambiar módulos de código evidenciaron un entorno altamente colaborativo orientado al cumplimiento de las metas del Trabajo Parcial.</p>
         <p><strong>AV2:</strong> Como equipo, planificamos el Sprint 3 con un Sprint Goal definido, un Sprint Backlog con tasks de 4 a 8 horas y un tablero de Trello con los estados To Do, In Process, To Review y Done. Cumplimos las metas de implementación del RESTful API en cada Bounded Context y registramos 105 commits propios del Sprint en el repositorio de Web Services. Quedaron pendientes el despliegue del API y la autenticación, que se reprogramaron explícitamente en el Sprint Backlog para no perder trazabilidad.</p>
+        <p><strong>TB2:</strong> Como equipo, planificamos el Sprint 4 con un Sprint Goal, un Sprint Backlog y un tablero de Trello con los estados To-do, In-Process, To-Review y Done, e integramos en <code>develop</code> 42 commits propios en los tres productos al 28 de noviembre. El flujo de pedido a discrepancia quedó implementado y verificado en ejecución local; a esa fecha seguían pendientes la publicación de las versiones finales, los videos finales y la exposición.</p>
       </td>
     </tr>
   </tbody>
@@ -7173,9 +7217,9 @@ El seguimiento se gestiona en un tablero público de Trello con cuatro columnas 
 
 ##### 5.2.4.4. Development Evidence for Sprint Review
 
-En esta sección se presentan los avances de implementación del Sprint 4 en los tres productos de la solución, con corte al 26 de noviembre de 2026. Los Web Services incorporan el pedido del residente, el pesaje neto, la guía de despacho, la salida con seguimiento GPS, el cierre de la recepción por proyecto, las fotografías protegidas de evidencia y el endpoint de contacto para suscripción. La Web Application incorpora las vistas de esos flujos y mejoras de internacionalización y accesibilidad. El Landing Page agrega el formulario de contacto conectado al API.
+En esta sección se presentan los avances de implementación del Sprint 4 en los tres productos de la solución, con corte al 28 de noviembre de 2026. Los Web Services incorporan el pedido del residente, el pesaje neto, la guía de despacho, la salida con seguimiento GPS, el cierre de la recepción por proyecto, las fotografías protegidas de evidencia y el endpoint de contacto para suscripción. La Web Application incorpora las vistas de esos flujos, mejoras de internacionalización y accesibilidad, y los enlaces a los términos y a la política de privacidad en el pie de página. El Landing Page agrega el formulario de contacto conectado al API.
 
-La tabla lista los 41 commits propios (sin commits de fusión) integrados en `develop` desde el 2026-11-15: 19 en `vigia-platform`, 21 en `vigia-web-application` y 1 en `vigia-website`.
+La tabla lista los 42 commits propios (sin commits de fusión) integrados en `develop` desde el 2026-11-15: 19 en `vigia-platform`, 22 en `vigia-web-application` y 1 en `vigia-website`.
 
 **Web Services** — https://github.com/upc-pre-202620-1asi0730-8084-Developers/vigia-platform
 
@@ -7226,6 +7270,7 @@ La tabla lista los 41 commits propios (sin commits de fusión) integrados en `de
 | upc-pre-202620-1asi0730-8084-Developers/vigia-web-application | fix/integration-regressions | 247f726 | fix(dispatch): refresh list state and improve action link targets | — | 2026-11-24 |
 | upc-pre-202620-1asi0730-8084-Developers/vigia-web-application | feature/role-regression-scalar | 7043939 | fix(reception): contain tables beside the detail panel | — | 2026-11-24 |
 | upc-pre-202620-1asi0730-8084-Developers/vigia-web-application | fix/reception-accessibility | b0e5145 | fix(reception): improve keyboard navigation, ARIA semantics, i18n and add A12 checklist | — | 2026-11-26 |
+| upc-pre-202620-1asi0730-8084-Developers/vigia-web-application | feature/footer-legal-links | a942a3f | feat(shared): add terms and privacy links to the footer | — | 2026-11-28 |
 
 **Landing Page** — https://github.com/upc-pre-202620-1asi0730-8084-Developers/vigia-website
 
@@ -7717,17 +7762,17 @@ Esta sección resume el estado de despliegue de los tres productos al 26 de novi
 
 ##### 5.2.4.8. Team Collaboration Insights during Sprint
 
-Esta subsección documenta la colaboración del equipo durante el Sprint 4, con corte al 26 de noviembre de 2026. El trabajo se desarrolló en ramas `feature/*` y `fix/*` integradas a `develop` bajo GitFlow y Conventional Commits, con la participación de los cuatro integrantes activos señalados en la sección 5.2.4.1.
+Esta subsección documenta la colaboración del equipo durante el Sprint 4, con corte al 28 de noviembre de 2026. El trabajo se desarrolló en ramas `feature/*` y `fix/*` integradas a `develop` bajo GitFlow y Conventional Commits, con la participación de los cuatro integrantes activos señalados en la sección 5.2.4.1.
 
 **Participación por integrante (commits en `develop` desde el 2026-11-15, sin fusiones).**
 
 | Team Member | GitHub Username | `vigia-platform` | `vigia-web-application` | `vigia-website` |
 |---|---|---|---|---|
 | Sandoval Cueto, Fabián | `JFabianSandoval` | 8 | 8 | 0 |
-| Lopez, Leonardo | `LeonardoLopez138` | 5 | 5 | 0 |
+| Lopez, Leonardo | `LeonardoLopez138` / `Deiko-138` | 5 | 6 | 0 |
 | Cárdenas Huaman, Mathias | `Usuario353` | 3 | 4 | 1 |
 | Ramos Cerdán, Elías | `eliocerdan` | 3 | 4 | 0 |
-| **Total** | | **19** | **21** | **1** |
+| **Total** | | **19** | **22** | **1** |
 
 El gráfico *Contributors* de GitHub solo considera la rama `main`, que a la fecha de corte no incorpora el trabajo del Sprint 4; por ello se presenta el historial de commits de `develop`.
 
@@ -7743,7 +7788,7 @@ El gráfico *Contributors* de GitHub solo considera la rama `main`, que a la fec
 
 ![Historial de commits de vigia-website (rama develop)](../../assets/chapther-5/inshiths/s4-website-commits.png)
 
-🟢 **Pendiente:** actualizar las cifras y las capturas al cierre del Sprint (2026-11-29).
+🟢 **Pendiente:** si se integran commits entre el corte (2026-11-28) y el cierre del Sprint (2026-11-29), actualizar las cifras y las capturas.
 
 ### 5.3. Validation Interviews
 
@@ -7878,7 +7923,7 @@ En la evaluación realizada, el entrevistado analizó los flujos de gestión de 
 | Fecha de la entrevista | *(13/11/2026)*                                                                   |
 | Inicio en el video consolidado | *0:00*                                                                           |
 | Captura                | ![Sprint3-owen.png](../../assets/chapther-5/sprint-3/Sprint3-owen.png) |
-| Url:                   | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a649_upc_edu_pe/IQCVfBDA6LJiRr1Ax88Ndc6tAVpeF9hvLHgSOAL6bcxfifg?e=lXaz1I&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D                                         |
+| Url:                   | [Ver video en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a649_upc_edu_pe/IQCVfBDA6LJiRr1Ax88Ndc6tAVpeF9hvLHgSOAL6bcxfifg?e=lXaz1I&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
 
 **Resumen de la entrevista 3**
 Durante la validación de la plataforma Vigía como responsable de obra, Owen Aguirre Campos destacó que los avisos prioritarios y alertas tempranas permiten identificar de inmediato situaciones críticas para priorizar el trabajo técnico y evitar sobrecostos. Asimismo, valoró la claridad en la trazabilidad de los despachos en tránsito y la comparación directa entre materiales enviados y recibidos, señalando que el respaldo con evidencias fotográficas y el historial cronológico resultan fundamentales para resolver discrepancias sin ambigüedades, auditar incidentes y optimizar futuros abastecimientos. Finalmente, identificó como oportunidades de mejora la traducción completa de ciertas etiquetas aún en inglés y la optimización en el tiempo de carga del mapa de geolocalización.
@@ -8184,6 +8229,7 @@ Este anexo consolida, para cada entrega del proyecto, el enlace privado al video
 | AV1 | `upc-pre-202620-1asi0730-8084-trazzalabs-expo-av1.mp4` |  🟢 *Pendiente: reemplazar este marcador por el enlace privado de Microsoft Stream.* |
 | TB1 | `upc-pre-202620-1asi0730-8084-trazzalabs-expo-tb1.mp4` |  🟢 *Pendiente: reemplazar este marcador por el enlace privado de Microsoft Stream.* |
 | AV2 | `upc-pre-202620-1asi0730-8084-trazzalabs-expo-av2.mp4` |  🟢 *Pendiente: agregar el enlace privado de Microsoft Stream.* |
+| TB2 | `upc-pre-202620-1asi0730-8084-trazzalabs-expo-tb2.mp4` |  🟢 *Pendiente: grabar la exposición (task `S4-18`) y agregar el enlace privado de Microsoft Stream.* |
 
 Además de los videos de exposición, el informe registra los videos de producto y de equipo: Needfinding Interviews (sección 2.2.2), Validation (sección 5.3.2), About-the-Product (sección 5.4) y About-The-Team (sección Conclusiones).
 

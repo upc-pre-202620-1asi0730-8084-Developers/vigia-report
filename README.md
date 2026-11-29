@@ -9,7 +9,7 @@ Informe del Trabajo Final del curso **1ASI0730 Aplicaciones Web** (UPC, ciclo 20
 | Informe | [vigia-report](https://github.com/upc-pre-202620-1asi0730-8084-Developers/vigia-report) | — |
 | Landing Page | [vigia-website](https://github.com/upc-pre-202620-1asi0730-8084-Developers/vigia-website) | https://upc-pre-202620-1asi0730-8084-developers.github.io/vigia-website/ |
 | Frontend Web Application | [vigia-web-application](https://github.com/upc-pre-202620-1asi0730-8084-Developers/vigia-web-application) | https://vigia-frontend-8084.web.app |
-| Web Services (RESTful API) | [vigia-platform](https://github.com/upc-pre-202620-1asi0730-8084-Developers/vigia-platform) | En desarrollo |
+| Web Services (RESTful API) | [vigia-platform](https://github.com/upc-pre-202620-1asi0730-8084-Developers/vigia-platform) | https://vigia-api-8084.northcentralus.cloudapp.azure.com |
 
 ## Integrantes
 
