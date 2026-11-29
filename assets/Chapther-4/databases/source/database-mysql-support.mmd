@@ -1,0 +1,71 @@
+erDiagram
+    user_accounts {
+        int id PK
+        varchar company_id
+        datetime created_at "NULL"
+        varchar email
+        varchar full_name
+        varchar normalized_username UK
+        varchar password_hash
+        varchar phone
+        varchar role
+        varchar timezone
+        datetime updated_at "NULL"
+        varchar username
+    }
+    projects {
+        int id PK
+        varchar city
+        varchar manager_id "NULL"
+        varchar manager_name
+        varchar name
+        decimal progress
+        varchar status
+        varchar zone
+    }
+    materials {
+        int id PK
+        varchar category
+        decimal current_stock
+        decimal minimum_stock
+        varchar name
+        varchar project_id "NULL"
+        varchar project_name
+        varchar unit
+    }
+    inventory_movements {
+        int id PK
+        date date
+        int material_id FK
+        varchar material_name
+        varchar project_id "NULL"
+        varchar project_name
+        decimal quantity
+        varchar type
+        varchar unit
+    }
+    activity_records {
+        int id PK
+        varchar action
+        varchar detail
+        datetime occurred_at
+        varchar reference
+        varchar status
+        varchar type
+        varchar user_name
+    }
+    contact_requests {
+        bigint id PK
+        varchar company_name
+        datetime created_at_utc
+        varchar email
+        varchar full_name
+        varchar locale
+        varchar message
+        varchar phone "NULL"
+        varchar plan "NULL"
+        varchar request_id UK "NULL"
+        varchar segment
+        varchar status
+    }
+    materials ||--o{ inventory_movements : "material_id"
