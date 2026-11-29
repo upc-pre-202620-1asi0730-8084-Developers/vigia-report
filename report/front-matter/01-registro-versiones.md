@@ -216,5 +216,11 @@ El objetivo de esta sección es resumir las modificaciones relevantes que se rea
       <td>Leonardo López</td>
       <td>Revisión de la entrega AV2: integración a <em>develop</em> de las ramas pendientes (anexo de evidencias en OneDrive, capturas de entrevistas y wireflows), corrección de la pauta del Video About-The-Team y de la ficha del Video About-the-Product, fecha de la entrevista de Needfinding de Owen Aguirre, video de navegación del Sprint 3 (sección 5.2.3.5), enlaces de Microsoft Stream de los videos del Sprint 3 y adición del Anexo B.</td>
     </tr>
+    <tr>
+      <td>2.0.0</td>
+      <td>2026-11-28</td>
+      <td>Leonardo López</td>
+      <td>Entrega TB2: adición del Sprint 4 (5.2.4), actualización de wireflows, Validation Interviews, evaluación heurística y Conclusiones; Student Outcome y Collaboration Insights de TB2, evidencia de desarrollo y colaboración con corte al 28/11/2026 y fila de TB2 en el Anexo A.</td>
+    </tr>
   </tbody>
 </table>

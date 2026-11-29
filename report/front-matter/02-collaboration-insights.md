@@ -64,3 +64,29 @@ Al 14 de noviembre de 2026, el repositorio `vigia-report` registra 24 Pull Reque
 **Figura 3.** Historial de commits de `vigia-report` (rama `develop`) del 30 de octubre al 14 de noviembre de 2026.
 
 ![Historial de commits de vigia-report](../../assets/chapther-5/inshiths/av2-report-commits.jpg)
+
+### TB2
+
+Para la entrega TB2 el informe siguió elaborándose bajo GitFlow, con ramas por tema (`docs/*`) integradas a `develop` mediante Pull Request y commits de corrección y consolidación sobre `develop`. En esta entrega se agregaron el Sprint 4 (sección 5.2.4), la actualización de las Validation Interviews, la evaluación heurística, los wireflows por rol y las conclusiones finales, además de la presentación TB2 y la evidencia de recepción, lo que se refleja en la versión 2.0.0 del Registro de Versiones del Informe.
+
+El siguiente cuadro resume los commits propios (sin commits de fusión) registrados en todas las ramas del repositorio al 28 de noviembre de 2026, antes de la consolidación final: los del periodo del Sprint 4 (desde el 15 de noviembre) y el acumulado del proyecto.
+
+| Integrante | Usuario de GitHub | Commits desde el 15/11 | Commits acumulados | Aportes al informe en el periodo |
+|---|---|---|---|---|
+| Lopez, Leonardo | `LeonardoLopez138` / `Deiko-138` | 7 | 66 | Correcciones de la entrega AV2, anexo de evidencias, videos del Sprint 3 e integración de ramas |
+| Cárdenas Huaman, Mathias Andree | `Usuario353` | 7 | 37 | Planificación del Sprint 4, wireflows, validación, heurísticas, conclusiones, evidencia de recepción y presentación TB2 |
+| Ramos Cerdán, Elías Daniel | `eliocerdan` | 0 | 43 | Sin commits en el informe al corte |
+| Sandoval Cueto, Fabián Jesus | `FabianSandovalCueto` / `JFabianSandoval` | 0 | 24 | Sin commits en el informe al corte |
+| Apaza Bocanegra, Elizabeth Noelia | `ApazaEN` | 0 | 48 | Sin asignación operativa en el Sprint 4 |
+
+Entre el 15 y el 28 de noviembre se fusionaron en `vigia-report` 7 Pull Requests (#29 a #35). Los analíticos de colaboración de la implementación del Sprint 4 se presentan en la sección 5.2.4.8.
+
+**Figura 4.** Pull Requests fusionados en `vigia-report` desde el 15 de noviembre de 2026.
+
+![Pull Requests de TB2 fusionados en vigia-report](../../assets/chapther-5/inshiths/tb2-report-pulls.png)
+
+**Figura 5.** Fragmento del historial de commits de `vigia-report` (rama `develop`) del 15 al 28 de noviembre de 2026.
+
+![Historial de commits de TB2 de vigia-report](../../assets/chapther-5/inshiths/tb2-report-commits.png)
+
+🟢 **Pendiente:** actualizar el cuadro y las capturas al cierre de la entrega, cuando se integren los aportes de las tasks `S4-08` a `S4-10` y `S4-16` a `S4-18`.
