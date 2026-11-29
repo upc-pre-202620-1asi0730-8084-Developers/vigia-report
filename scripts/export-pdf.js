@@ -153,7 +153,9 @@ blockquote { margin: 8px 0; padding: 0 10px; border-left: 3px solid #d0d7de; col
 div[align="center"] { text-align: center; } div[align="center"] table { margin-left: auto; margin-right: auto; width: auto; }
 `;
 
-const markdown = fs.readFileSync(BUNDLE, 'utf8').replace(/\r\n/g, '\n').replace(/<!--[\s\S]*?-->/g, '');
+// El relleno de <br> al final de la carátula solo sirve en GitHub; en el PDF genera una página en blanco.
+const markdown = fs.readFileSync(BUNDLE, 'utf8').replace(/\r\n/g, '\n').replace(/<!--[\s\S]*?-->/g, '')
+  .replace(/(?:<br\s*\/?>\s*){5,}(?=<\/div>)/g, '');
 const body = render(markdown.split('\n'));
 const base = pathToFileURL(path.dirname(BUNDLE) + path.sep).href;
 // <base> resolvería las anclas internas contra la carpeta, por eso las imágenes se convierten a rutas absolutas.
