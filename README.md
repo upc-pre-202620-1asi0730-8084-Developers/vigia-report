@@ -140,6 +140,7 @@ Informe del Trabajo Final del curso **1ASI0730 Aplicaciones Web** (UPC, ciclo 20
 - [Bibliografía](report/bibliografia/11-bibliografia.md)
 - [Anexo A. Videos de Exposiciones](annexes/99-anexo-videos-exposiciones.md)
 - [Anexo B. Repositorio de Evidencias en OneDrive](annexes/98-anexo-evidencias-onedrive.md)
+- [Anexo C. Indicaciones para secciones que incluyen Videos](annexes/97-anexo-indicaciones-videos.md)
 <!-- toc:end -->
 
 ## Generación del informe

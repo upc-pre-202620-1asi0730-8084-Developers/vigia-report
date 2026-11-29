@@ -529,6 +529,7 @@ Entre el 15 y el 28 de noviembre se fusionaron en `vigia-report` 7 Pull Requests
 - [Bibliografía](#bibliografía)
 - [Anexo A. Videos de Exposiciones](#anexo-a-videos-de-exposiciones)
 - [Anexo B. Repositorio de Evidencias en OneDrive](#anexo-b-repositorio-de-evidencias-en-onedrive)
+- [Anexo C. Indicaciones para secciones que incluyen Videos](#anexo-c-indicaciones-para-secciones-que-incluyen-videos)
 
 <div style="page-break-after: always;"></div>
 
@@ -8242,3 +8243,17 @@ Además de los videos de exposición, el informe registra los videos de producto
 ## Anexo B. Repositorio de Evidencias en OneDrive
 
 * **Repositorio en OneDrive:** [Carpeta de Evidencias del Proyecto - OneDrive](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221a132_upc_edu_pe/IgDr9W-rjfD6R4F16bVgbwlQAXA7A0IEX4jjZ5Jhltt6bY4?e=iPpsjB)
+
+<div style="page-break-after: always;"></div>
+
+## Anexo C. Indicaciones para secciones que incluyen Videos
+
+En este anexo se presentan las características, el contenido y los enlaces correspondientes a los videos elaborados durante el desarrollo del proyecto Vigía, de acuerdo con las especificaciones del Final Project Statement.
+
+| Sección | Características del video | Sobre el contenido | Integración y entrega |
+|---|---|---|---|
+| **Needfinding Interviews** | **Cantidad:** 1 video consolidado.<br>**Nombre:** upc-pre-202620-1asi0730-8084-trazzalabs-needfinding-sprint-1.mp4<br>**Formato:** MP4.<br>**Duración:** 3 a 5 minutos por entrevista. | Entrevistas realizadas a representantes de los dos segmentos objetivo de Vigía, orientadas a identificar sus necesidades, problemas y oportunidades de mejora. | **Sección:** 2.2.2. Registro de entrevistas.<br>**Microsoft Stream:** Pendiente de enlace consolidado. |
+| **Prototypes Navigation / Product Navigation** | **Cantidad:** 1 video por sprint aplicable.<br>**Nomenclatura:** upc-pre-202620-1asi0730-8084-trazzalabs-prototypenavigation-sprint-n.mp4 / upc-pre-202620-1asi0730-8084-trazzalabs-productnavigation-sprint-n.mp4<br>**Formato:** MP4.<br>**Duración:** 3 a 5 minutos por aplicación. | Demostración de los principales flujos de navegación del Landing Page y la Web Application, priorizando los procesos relacionados con el core business de Vigía. | **Secciones:** 4.5. Web Applications Prototyping y Execution Evidence for Sprint Review.<br>**Prototypes Navigation:** https://tinyurl.com/2btzqwvo<br>**Product Navigation – Sprint 3:** Pendiente de URL corta.<br>**Product Navigation – Sprint 4:** Pendiente. |
+| **Validation Interviews** | **Cantidad:** 1 video consolidado.<br>**Nombre:** upc-pre-202620-1asi0730-8084-trazzalabs-validation-sprint-4.mp4<br>**Formato:** MP4.<br>**Duración:** 3 a 5 minutos por entrevista. | Sesiones de validación realizadas con usuarios de ambos segmentos objetivo, quienes interactúan con la solución y proporcionan observaciones sobre su funcionalidad, usabilidad y experiencia de usuario. | **Sección:** 5.3.2. Registro de entrevistas.<br>**Microsoft Stream:** Pendiente de enlace consolidado. |
+| **About the Product** | **Cantidad:** 1 video.<br>**Nombre:** upc-pre-202620-1asi0730-8084-trazzalabs-about-the-product-sprint-4.mp4<br>**Formato:** MP4.<br>**Duración:** 1 a 3 minutos. | Presentación promocional de Vigía, destacando su modelo de negocio, funcionalidades, beneficios, escenas de interacción con el producto y testimonios de usuarios de ambos segmentos objetivo. | **Sección:** 5.4. Video About-the-Product.<br>**YouTube (versión AV2):** https://youtu.be/RjaLFXTpLvg<br>**Microsoft Stream:** Pendiente de URL corta de la versión final.<br>**Integración:** Landing Page. |
+| **About the Team** | **Cantidad:** 1 video.<br>**Nombre:** upc-pre-202620-1asi0730-8084-trazzalabs-about-the-team-sprint-4.mp4<br>**Formato:** MP4.<br>**Duración:** 5 minutos de retrospectiva grupal y 1 minuto por integrante. | Presentación del proceso de trabajo colaborativo, actividades realizadas, testimonios individuales, logros alcanzados y desarrollo de las competencias correspondientes al Student Outcome. | **Sección:** Conclusiones – Video About-the-Team.<br>**YouTube (versión AV2):** https://youtu.be/8jhRrFqgy-8<br>**Microsoft Stream:** Pendiente de URL corta de la versión final.<br>**Integración:** Landing Page. |

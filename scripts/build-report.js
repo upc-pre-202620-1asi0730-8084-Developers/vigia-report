@@ -72,6 +72,7 @@ const back = [
   path.join(REPORT, 'bibliografia', '11-bibliografia.md'),
   path.join(ROOT, 'annexes', '99-anexo-videos-exposiciones.md'),
   path.join(ROOT, 'annexes', '98-anexo-evidencias-onedrive.md'),
+  path.join(ROOT, 'annexes', '97-anexo-indicaciones-videos.md'),
 ];
 
 const ordered = [...front, ...chapterFiles, ...back];
