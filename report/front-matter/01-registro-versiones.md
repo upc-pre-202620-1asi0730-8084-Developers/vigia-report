@@ -256,7 +256,7 @@ El objetivo de esta sección es resumir las modificaciones relevantes que se rea
       <td>1.1.8</td>
       <td>2026-11-27</td>
       <td>Mathias Cárdenas</td>
-      <td>Actualización de los Web Applications Wireflow Diagrams, corrección de rutas y funcionalidades por rol, revisión de los registros de Needfinding Interviews y Validation Interviews, e incorporación de la documentación correspondiente al proceso de recepción y verificación de materiales.</td>
+      <td>Actualización de los Web Applications Wireflow Diagrams, corrección de rutas y funcionalidades por rol, revisión de los registros de Needfinding Interviews y Validation Interviews, e incorporación de la documentación correspondiente al proceso de recepción y verificación de materiales; ampliación de la evaluación heurística a las seis entrevistas de validación y actualización de las conclusiones de validación.</td>
     </tr>
     <tr>
       <td>1.1.9</td>
@@ -268,7 +268,7 @@ El objetivo de esta sección es resumir las modificaciones relevantes que se rea
       <td>1.1.10</td>
       <td>2026-11-28</td>
       <td>Leonardo López</td>
-      <td>Consolidación de las ramas pendientes del informe para la preparación del TB2, actualización de enlaces de Microsoft Stream, incorporación del video de navegación del Sprint 3 y adición del Anexo B de evidencias en OneDrive.</td>
+      <td>Consolidación de las ramas pendientes del informe para la preparación del TB2, actualización de enlaces de Microsoft Stream, incorporación del video de navegación del Sprint 3 y adición del Anexo B de evidencias en OneDrive. Incorporación del Student Outcome y de los Collaboration Insights de TB2, actualización de la evidencia de desarrollo y colaboración del Sprint 4, reporte de participación individual de TB2 y script de exportación del informe a PDF.</td>
     </tr>
     <tr>
       <td>1.1.11</td>
@@ -285,44 +285,20 @@ El objetivo de esta sección es resumir las modificaciones relevantes que se rea
     <tr>
       <td>1.1.13</td>
       <td>2026-11-29</td>
-      <td>Mathias Cárdenas</td>
-      <td>Actualización prevista de las evaluaciones heurísticas considerando las seis entrevistas de validación, incorporación de hallazgos y capturas, revisión de las conclusiones de validación y documentación de las evidencias del contexto On-Site Receipt and Verification.</td>
+      <td>Elías Ramos</td>
+      <td>Ajuste del minuto de inicio en el registro de Needfinding Interviews (sección 2.2.2) y retiro de las notas de estado de las secciones 2.2.2 y 5.3.2.</td>
     </tr>
     <tr>
       <td>1.1.14</td>
       <td>2026-11-29</td>
-      <td>Fabián Sandoval</td>
-      <td>Actualización prevista de Software Deployment Configuration y Software Deployment Evidence for Sprint Review, incluyendo las versiones finales, configuración de infraestructura, migraciones de base de datos y evidencias del despliegue del backend y frontend.</td>
+      <td>Leonardo López</td>
+      <td>Reemplazo de enlaces acortados por enlaces directos a artefactos de los capítulos I, II y IV; alineación de las notas técnicas con la implementación (token Bearer y MySQL); incorporación del esquema físico de la base de datos (sección 4.8.1); actualización de la configuración de despliegue (sección 5.1.4); y corrección de estados del Sprint Backlog 3 con capturas de la documentación de servicios.</td>
     </tr>
     <tr>
       <td>1.1.15</td>
       <td>2026-11-29</td>
       <td>Leonardo López</td>
-      <td>Actualización prevista del Sprint Backlog, Development Evidence, Execution Evidence, Services Documentation Evidence y Team Collaboration Insights del Sprint 4, incorporando los commits, resultados de pruebas y capturas correspondientes al cierre del desarrollo.</td>
-    </tr>
-    <tr>
-      <td>1.1.16</td>
-      <td>2026-11-29</td>
-      <td>Elías Ramos</td>
-      <td>Actualización prevista de los enlaces y evidencias audiovisuales del proyecto, revisión del Video About-the-Product y Video About-the-Team, y verificación de la presentación de las URLs según las observaciones del docente.</td>
-    </tr>
-    <tr>
-      <td>1.1.17</td>
-      <td>2026-11-29</td>
-      <td>Mathias Cárdenas</td>
-      <td>Revisión final prevista de la coherencia entre las entrevistas de validación, evaluaciones heurísticas, conclusiones y funcionalidades contempladas en el alcance del TB2.</td>
-    </tr>
-    <tr>
-      <td>1.1.18</td>
-      <td>2026-11-29</td>
-      <td>Leonardo López</td>
-      <td>Consolidación prevista de los aportes individuales al Student Outcome, Project Report Collaboration Insights, Registro de Versiones y Conclusiones del TB2, así como revisión de la estructura y tabla de contenidos del informe.</td>
-    </tr>
-    <tr>
-      <td>1.2.0</td>
-      <td>2026-11-30</td>
-      <td>Fabián Sandoval</td>
-      <td>Consolidación y publicación prevista de la versión final del informe correspondiente a la entrega TB2, incluyendo la verificación de los artefactos, evidencias de implementación, despliegue, validación y documentación del proyecto.</td>
+      <td>Actualización del Sprint Backlog, Services Documentation Evidence, Software Deployment Evidence y Team Collaboration Insights del Sprint 4; corrección de las cifras de Collaboration Insights de AV2 y TB2 y del Student Outcome; y actualización del reporte de participación individual de TB2.</td>
     </tr>
   </tbody>
 </table>
