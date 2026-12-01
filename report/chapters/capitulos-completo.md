@@ -472,7 +472,7 @@ El siguiente cuadro resume los commits propios (sin commits de fusión) registra
 | Lopez, Leonardo | `LeonardoLopez138` / `Deiko-138` | 13 | 72 | Correcciones de la entrega AV2, anexo de evidencias, videos del Sprint 3, integración de ramas, Student Outcome, Collaboration Insights, evidencia del Sprint 4, reporte de participación y exportación del informe TB2 |
 | Cárdenas Huaman, Mathias Andree | `Usuario353` | 7 | 37 | Planificación del Sprint 4, wireflows, validación, heurísticas, conclusiones, evidencia de recepción y presentación TB2 |
 | Ramos Cerdán, Elías Daniel | `eliocerdan` | 7 | 50 | Sprint Goals 3 y 4, enlaces de videos de entrevistas, Registro de Versiones, bibliografía y anexos de videos |
-| Sandoval Cueto, Fabián Jesus | `FabianSandovalCueto` / `JFabianSandoval` | 0 | 24 | Sin commits en el informe al corte |
+| Sandoval Cueto, Fabián Jesús | `FabianSandovalCueto` / `JFabianSandoval` | 11 | 35 | Actualización de diagramas de clases, Sprint Backlog del Sprint 3, evidencias de ejecución y despliegue de los Sprints 3 y 4, documentación de servicios y consolidación del informe. |
 | Apaza Bocanegra, Elizabeth Noelia | `ApazaEN` | 0 | 48 | Sin asignación operativa en el Sprint 4 |
 
 Entre el 15 y el 28 de noviembre se fusionaron en `vigia-report` 7 Pull Requests (#29 a #35). Los analíticos de colaboración de la implementación del Sprint 4 se presentan en la sección 5.2.4.8.
@@ -481,13 +481,18 @@ Entre el 15 y el 28 de noviembre se fusionaron en `vigia-report` 7 Pull Requests
 
 ![Pull Requests de TB2 fusionados en vigia-report](../../assets/chapther-5/inshiths/tb2-report-pulls.png)
 
-**Figura 5.** Fragmentos del historial de commits de `vigia-report` (rama `develop`) del 15 al 29 de noviembre de 2026.
+**Figura 5.** Fragmentos del historial de commits de `vigia-report` (rama `develop`) del 15 al 30 de noviembre de 2026.
 
 ![Historial de commits de TB2 de vigia-report](../../assets/chapther-5/inshiths/tb2-report-commits.png)
 
 ![Historial de commits de vigia-report del 29 de noviembre de 2026](../../assets/chapther-5/inshiths/tb2-report-commits-2911.jpg)
 
-🟢 **Pendiente:** actualizar el cuadro y las capturas al cierre de la entrega, cuando se integren los aportes de las tasks `S4-08` a `S4-10` y `S4-16` a `S4-18`.
+![Historial de commits de vigia-report del 30 de noviembre de 2026](../../assets/chapther-5/inshiths/tb2-report-commits-3011.png)
+**Figura 6.** Métricas de colaboración del repositorio `vigia-report` obtenidas mediante GitHub Insights.
+
+La siguiente evidencia muestra la participación de los integrantes en la elaboración y actualización del informe del proyecto durante los últimos tres meses, incluyendo las contribuciones realizadas para la entrega TB2.
+
+![GitHub Contributors - Project Report](../../assets/front-matter/collaboration-insights/tb2-report-contributors.png)
 
 <div style="page-break-after: always;"></div>
 
@@ -6209,7 +6214,13 @@ El sitio incluye las secciones Inicio, Cómo funciona, Beneficios, Planes, Demo,
 
 ![landing (5).png](../../assets/chapther-5/landing%20(5).png)
 
-🟢 **Pendiente:** agregar el enlace al video que muestra la visualización y navegación logradas en el Sprint 1.
+**Video de navegación del Sprint 1.** El video recorre el Landing Page publicado: la portada con la propuesta de valor, los beneficios, los planes, el formulario de contacto y la página de términos y condiciones. Dura 00:42 y se grabó el 30/11/2026 sobre la versión vigente del sitio.
+
+*Captura del video de navegación del Landing Page.*
+
+[![Captura del video de navegación del Sprint 1](../../assets/chapther-5/sprint-1/video-product-navigation-sprint-1.png)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a649_upc_edu_pe/IQA4Qo5CThNzQ5x-8NBfO6iIAXS5DubxNFLBX_KeltvQhcI?e=O5U0Va)
+
+**URL en Microsoft Stream:** [Ver video en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a649_upc_edu_pe/IQA4Qo5CThNzQ5x-8NBfO6iIAXS5DubxNFLBX_KeltvQhcI?e=O5U0Va)
 
 ##### 5.2.1.6. Services Documentation Evidence for Sprint Review
 
@@ -7357,7 +7368,7 @@ El seguimiento se gestiona en un tablero público de Trello con cuatro columnas 
 
 **Figura 2.** Board del Sprint 4 (TB2 — Trabajo final) en Trello *(captura de seguimiento; actualizar con el estado definitivo al cierre del Sprint)*.
 
-![Board del Sprint 4 en Trello](../../assets/chapther-5/sprint-backlog-4.jpg)
+![trello tb2.png](../../assets/chapther-5/trello%20tb2.png)
 
 **Historias comprometidas del Sprint 4**
 
@@ -8178,33 +8189,43 @@ Durante el Sprint 4 se prepararon y publicaron las versiones finales de los tres
 
 ##### 5.2.4.8. Team Collaboration Insights during Sprint
 
-Esta subsección documenta la colaboración del equipo durante el Sprint 4, con corte al 28 de noviembre de 2026. El trabajo se desarrolló en ramas `feature/*` y `fix/*` integradas a `develop` bajo GitFlow y Conventional Commits, con la participación de los cuatro integrantes activos señalados en la sección 5.2.4.1.
+Esta subsección documenta la colaboración del equipo durante el Sprint 4, con corte al 30 de noviembre de 2026. El trabajo se desarrolló en ramas `feature/*`, `fix/*`, `docs/*` y `release/*`, integradas a `develop` y publicadas en `main` bajo GitFlow y Conventional Commits, con la participación de los cuatro integrantes activos señalados en la sección 5.2.4.1.
 
-**Participación por integrante (commits en `develop` desde el 2026-11-15, sin fusiones).**
+**Participación por integrante (commits sin fusiones en `main` y `develop` desde el 2026-11-15).**
 
-| Team Member | GitHub Username | `vigia-platform` | `vigia-web-application` | `vigia-website` |
-|---|---|---|---|---|
-| Sandoval Cueto, Fabián | `JFabianSandoval` | 8 | 8 | 0 |
-| Lopez, Leonardo | `LeonardoLopez138` / `Deiko-138` | 5 | 6 | 0 |
-| Cárdenas Huaman, Mathias | `Usuario353` | 3 | 4 | 1 |
-| Ramos Cerdán, Elías | `eliocerdan` | 3 | 4 | 0 |
-| **Total** | | **19** | **22** | **1** |
+| Team Member | GitHub Username | `vigia-platform` | `vigia-web-application` | `vigia-website` | Total |
+|---|---|---|---|---|---|
+| Sandoval Cueto, Fabián | `JFabianSandoval` | 14 | 19 | 2 | 35 |
+| Lopez, Leonardo | `LeonardoLopez138` / `Deiko-138` | 5 | 6 | 4 | 15 |
+| Cárdenas Huaman, Mathias | `Usuario353` | 3 | 5 | 1 | 9 |
+| Ramos Cerdán, Elías | `eliocerdan` | 3 | 4 | 1 | 8 |
+| **Total** | | **25** | **34** | **8** | **67** |
 
-El gráfico *Contributors* de GitHub solo considera la rama `main`, que a la fecha de corte no incorpora el trabajo del Sprint 4; por ello se presenta el historial de commits de `develop`.
+Los conteos de `main` y `develop` coinciden, porque el trabajo del Sprint 4 ya se integró en ambas ramas. El gráfico *Contributors* de GitHub considera la rama `main`; desde la publicación de los releases del 30 de noviembre incluye el trabajo del Sprint 4, por lo que las figuras 4 a 6 corresponden a ese periodo.
 
-**Figura 1.** Fragmento del historial de commits de vigia-platform (rama develop).
+**Figura 1.** Historial de commits de vigia-platform (rama `main`) desde el 15 de noviembre de 2026.
 
-![Fragmento del historial de commits de vigia-platform (rama develop)](../../assets/chapther-5/inshiths/s4-platform-commits.png)
+![Historial de commits de vigia-platform (rama main)](../../assets/chapther-5/inshiths/s4-platform-commits-3011.png)
 
-**Figura 2.** Fragmento del historial de commits de vigia-web-application (rama develop).
+**Figura 2.** Historial de commits de vigia-web-application (rama `main`) desde el 15 de noviembre de 2026.
 
-![Fragmento del historial de commits de vigia-web-application (rama develop)](../../assets/chapther-5/inshiths/s4-webapp-commits.png)
+![Historial de commits de vigia-web-application (rama main)](../../assets/chapther-5/inshiths/s4-webapp-commits-3011.png)
 
-**Figura 3.** Historial de commits de vigia-website (rama develop).
+**Figura 3.** Historial de commits de vigia-website (rama `main`) desde el 15 de noviembre de 2026.
 
-![Historial de commits de vigia-website (rama develop)](../../assets/chapther-5/inshiths/s4-website-commits.png)
+![Historial de commits de vigia-website (rama main)](../../assets/chapther-5/inshiths/s4-website-commits-3011.png)
 
-*Verificación del 29/11/2026: no se integraron commits posteriores al corte en la rama `develop` de los tres productos, por lo que las cifras y las capturas se mantienen.*
+**Figura 4.** Gráfico *Contributors* de vigia-platform, del 15 al 30 de noviembre de 2026.
+
+![Contributors de vigia-platform](../../assets/chapther-5/inshiths/s4-platform-contributors-3011.png)
+
+**Figura 5.** Gráfico *Contributors* de vigia-web-application, del 15 al 30 de noviembre de 2026.
+
+![Contributors de vigia-web-application](../../assets/chapther-5/inshiths/s4-webapp-contributors-3011.png)
+
+**Figura 6.** Gráfico *Contributors* de vigia-website, del 15 al 30 de noviembre de 2026.
+
+![Contributors de vigia-website](../../assets/chapther-5/inshiths/s4-website-contributors-3011.png)
 
 ### 5.3. Validation Interviews
 
@@ -8538,10 +8559,6 @@ El Video About-the-Product presenta Vigía a los visitantes del Landing Page y a
 
 El video está incrustado en la sección *Así funciona Vigía* del Landing Page, en el repositorio `vigia-website`, y su título se traduce al inglés mediante el selector de idioma.
 
-**Aspectos por corregir antes de la entrega.**
-
-- 🟢 *Opiniones de usuarios:* el Anexo C pide al menos una opinión por cada segmento objetivo, y el enunciado un testimonio positivo de un usuario que participó en las entrevistas de validación. En la revisión del 28/11/2026 el video muestra el Landing Page y la Web Application, sin opiniones: incorporar un fragmento por segmento de las entrevistas de la sección 5.3.2 y publicar la versión final en YouTube y Microsoft Stream.
-
 <div style="page-break-after: always;"></div>
 
 ## Conclusiones
@@ -8770,11 +8787,13 @@ World Wide Web Consortium. (2023b, 5 de octubre). *Web Content Accessibility Gui
 Este anexo consolida, para cada entrega del proyecto, el enlace privado al video de exposición correspondiente, publicado en Microsoft Stream, conforme a lo indicado en el Anexo C del enunciado del proyecto.
 
 | Entrega | Nombre del archivo | Enlace (Microsoft Stream) |
-|---|---|---|
-| AV1 | `upc-pre-202620-1asi0730-8084-trazzalabs-expo-av1.mp4` | https://t.ly/_9JKL |
-| TB1 | `upc-pre-202620-1asi0730-8084-trazzalabs-expo-tb1.mp4` | https://t.ly/yJChj |
-| AV2 | `upc-pre-202620-1asi0730-8084-trazzalabs-expo-av2.mp4` | https://t.ly/COUlL |
-| TB2 | `upc-pre-202620-1asi0730-8084-trazzalabs-expo-tb2.mp4` |  🟢 *Pendiente: grabar la exposición (task `S4-18`) y agregar el enlace privado de Microsoft Stream.* |
+|---|---|---------------------------|
+| AV1 | `upc-pre-202620-1asi0730-8084-trazzalabs-expo-av1.mp4` | https://t.ly/_9JKL        |
+| TB1 | `upc-pre-202620-1asi0730-8084-trazzalabs-expo-tb1.mp4` | https://t.ly/yJChj        |
+| AV2 | `upc-pre-202620-1asi0730-8084-trazzalabs-expo-av2.mp4` | https://t.ly/COUlL        |
+| TB2 | `upc-pre-202620-1asi0730-8084-trazzalabs-expo-tb2.mp4` | https://t.ly/u5s19        |
+
+Link TB2 Expo sin url acortado: https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a649_upc_edu_pe/IQCZyAjB_kPfT51_9yriGjR_AXfa6dI9VnjzC5YsZ7Cnqzs?e=Q3xEIm
 
 Además de los videos de exposición, el informe registra los videos de producto y de equipo: Needfinding Interviews (sección 2.2.2), Validation (sección 5.3.2), About-the-Product (sección 5.4) y About-The-Team (sección Conclusiones).
 
