@@ -4271,6 +4271,8 @@ Pasos para desplegar una nueva versión del API:
 4. Ejecutar `sudo bash deploy.sh` desde `deploy/azure`: valida la configuración, construye la imagen, espera a MySQL, aplica las migraciones, crea el administrador inicial y levanta el API con Caddy para HTTPS (guía `deploy/azure/README.md` del repositorio).
 5. Verificar `/health`, la documentación y una consulta autenticada, y actualizar `.env.production` de la Web Application si cambia la URL base.
 
+Desde el Sprint 4 los pasos 2 a 4 se ejecutan solos. La máquina virtual mantiene una copia del repositorio en `/opt/vigia` y un temporizador de `systemd` (`vigia-update.timer`) ejecuta cada 5 minutos el script `deploy/azure/update.sh`: si la rama `main` tiene un commit nuevo, respalda la base de datos, ejecuta `deploy.sh` y comprueba `/health`. Para publicar una versión basta con integrar el release en `main`; el procedimiento manual queda como alternativa para la primera instalación o una recuperación (sección 5.2.4.7).
+
 **Frontend Web Application (Firebase Hosting).**
 
 | Parámetro | Valor |
@@ -4286,6 +4288,8 @@ Pasos para desplegar una nueva versión:
 2. Ejecutar `npm install` y `npm run build` sobre `develop` para generar la carpeta `dist/`.
 3. Autenticarse con `firebase login` y publicar con `firebase deploy --only hosting` sobre el proyecto `vigia-frontend-8084` (definido en `.firebaserc`). La configuración `firebase.json` publica la carpeta `dist` y redirige todas las rutas a `index.html`, como requiere una Single Page Application.
 4. Verificar la URL de producción y registrar la evidencia en la sección 5.2.X.7 del Sprint correspondiente.
+
+La Web Application también se publica en GitHub Pages (https://upc-pre-202620-1asi0730-8084-developers.github.io/vigia-web-application/) mediante el workflow de GitHub Actions del repositorio, que compila y publica el sitio en cada merge a `main`.
 
 El archivo `.env.production` define la URL base de los servicios que consume la aplicación. En el Sprint 2 apuntaba al servidor simulado (sección 5.2.2.6); desde la versión 2.1.0 apunta a la URL del RESTful API en Azure (sección 5.2.3.7).
 
@@ -6744,12 +6748,12 @@ El tablero tiene visibilidad pública y puede consultarse sin iniciar sesión: h
 | US-03 | T-04 | Integración del formulario de pedido | Conectar el formulario de pedido de la Web App con `/api/v1/orders`. | 5 | Lopez, Leonardo | To Do |
 | US-18 | T-05 | Dominio de vehículos | Agregado `Vehicle`, comandos y servicios de registro y vinculación de dispositivo GPS. | 6 | Apaza Bocanegra, Elizabeth | Done |
 | US-18 | T-06 | `VehiclesController` | Repositorios EF Core y endpoints de vehículos, vinculación `gps-device` y actualización de posición. | 6 | Apaza Bocanegra, Elizabeth | Done |
-| US-18 | T-07 | Vista de registro de unidad y vínculo GPS | Conectar la pantalla de Transporte y Flota con `/api/v1/vehicles`. | 6 | Apaza Bocanegra, Elizabeth | To Do |
+| US-18 | T-07 | Vista de registro de unidad y vínculo GPS | Conectar la pantalla de Transporte y Flota con `/api/v1/vehicles`. | 6 | Apaza Bocanegra, Elizabeth | Done |
 | US-19 | T-08 | Geocercas | Modelo `Geofence` y `GeofencesController` para definir y consultar geocercas. | 6 | Apaza Bocanegra, Elizabeth | Done |
-| US-19 | T-09 | Vista de mapa para geocercas | Vista con mapa para dibujar el perímetro del predio y confirmar la geocerca. | 8 | Ramos Cerdán, Elías | To Do |
+| US-19 | T-09 | Vista de mapa para geocercas | Vista con mapa para dibujar el perímetro del predio y confirmar la geocerca. | 8 | Ramos Cerdán, Elías | Done |
 | US-04 | T-10 | Dominio de despachos | Agregado `Dispatch` con ítems, servicios de comando y consulta y repositorio EF Core. | 8 | Lopez, Leonardo | Done |
 | US-04 | T-11 | `DispatchesController` | Endpoints de despachos: ítems, asignación de vehículo, cambio de estado y cancelación. | 6 | Lopez, Leonardo | Done |
-| US-04 | T-12 | Vista de conformación de carga | Conectar la pantalla de Despachos con `/api/v1/dispatches`. | 6 | Ramos Cerdán, Elías | To Do |
+| US-04 | T-12 | Vista de conformación de carga | Conectar la pantalla de Despachos con `/api/v1/dispatches`. | 6 | Ramos Cerdán, Elías | Done |
 | TS-02 | T-13 | Endpoint de registro de pesaje | `POST /api/v1/dispatches/{dispatchId}/weighing`: recibe el peso en kilogramos y lo registra en el despacho con su evento en la línea de tiempo. | 5 | Sandoval Cueto, Fabián | To Do (trasladada al Sprint 4) |
 | TS-01 | T-14 | Autenticación | `POST /api/v1/authentication/sign-in`: valida las credenciales contra el hash almacenado y emite un token Bearer con el usuario y el rol. | 8 | Sandoval Cueto, Fabián | Done (integrada en `v1.0.0`) |
 | TS-06 | T-15 | Endpoint de contacto | `POST /api/v1/contact-requests`: recibe y valida los datos del formulario de contacto del Landing Page. | 4 | Cárdenas Huaman, Mathias | To Do (trasladada al Sprint 4) |
@@ -6759,10 +6763,12 @@ El tablero tiene visibilidad pública y puede consultarse sin iniciar sesión: h
 | Transversal | T-21 | Migraciones de base de datos | Migración inicial `InitialCreate` de Entity Framework Core con la configuración consolidada de los Bounded Contexts; el API se crea con migraciones. | 6 | Sandoval Cueto, Fabián | Done |
 | Web App | T-22 | Mejora de la interfaz v2 | Alinear el diseño de la Web Application con el mock-up v2: layout, barra lateral, variables de tema y etiquetas de recepción. | 8 | Apaza Bocanegra, Elizabeth | Done |
 | Web App | T-23 | Release v2.0.0 de la Web Application | Eliminar la ruta de Reportes sin uso, subir la versión a 2.0.0 y publicar en Firebase Hosting. | 4 | Apaza Bocanegra, Elizabeth | Done |
-| Transversal | T-19 | Documentación OpenAPI | Documentar los endpoints de cada Bounded Context con OpenAPI. | 4 | Todo el equipo | In Process |
-| Transversal | T-20 | Despliegue de los Web Services | Desplegar la primera versión del RESTful API con su base de datos y variables de entorno. | 8 | Sandoval Cueto, Fabián | To Do |
+| Transversal | T-19 | Documentación OpenAPI | Documentar los endpoints de cada Bounded Context con OpenAPI. | 4 | Todo el equipo | Done |
+| Transversal | T-20 | Despliegue de los Web Services | Desplegar la primera versión del RESTful API con su base de datos y variables de entorno. | 8 | Sandoval Cueto, Fabián | Done |
 
-**Total de horas estimadas:** 148 h. Completadas (Done): 102 h. En revisión (To Review): 0 h. Pendientes: 46 h.
+**Total de horas estimadas:** 148 h. Completadas (Done): 134 h. En revisión (To Review): 0 h. Pendientes: 14 h.
+
+*Estados actualizados el 30/11/2026: T-07, T-09 y T-12 forman parte de la Web Application `v2.1.0`, que ya consume el API (sección 5.2.3.5); T-19 y T-20 se cerraron con la publicación del API `v1.0.0` y su documentación Scalar en Azure el 14/11/2026 (secciones 5.2.3.6 y 5.2.3.7). T-04 se completó en el Sprint 4.*
 
 *Estados corregidos el 28/11/2026 al contrastarlos con el repositorio: T-14 quedó integrada en `v1.0.0` (`b1273df`); T-13 y T-15 no formaron parte de la versión publicada y se implementaron en el Sprint 4 (`8ebdcd9` y `62eebfc`).*
 
@@ -7144,7 +7150,7 @@ Durante el Sprint 3 el trabajo de despliegue se centró en preparar la publicaci
 |---|---|---|---|---|
 | Landing Page v1.1.0 | GitHub Pages (rama `main`, carpeta `/docs`) | https://upc-pre-202620-1asi0730-8084-developers.github.io/vigia-website/ | `vigia-website` | Desplegado (etiqueta `v1.1.0`) |
 | Frontend Web Application v2.1.0 | Firebase Hosting | https://vigia-frontend-8084.web.app | `vigia-web-application` | Desplegado (etiqueta `v2.1.0`) |
-| Web Services (RESTful API) v1.0.0 | Máquina virtual Ubuntu en Azure (Docker Compose, MySQL y Caddy para HTTPS) | https://vigia-api-8084.northcentralus.cloudapp.azure.com | `vigia-platform` | Configurado (etiqueta `v1.0.0`); disponibilidad por verificar |
+| Web Services (RESTful API) v1.0.0 | Máquina virtual Ubuntu en Azure (Docker Compose, MySQL y Caddy para HTTPS) | https://vigia-api-8084.northcentralus.cloudapp.azure.com | `vigia-platform` | Desplegado (etiqueta `v1.0.0`) |
 
 **Web Application v2.0.0.** La versión 2.0.0 se integró a `develop` mediante la rama `release/v2.0.0`, siguiendo GitFlow, y se publicó en Firebase Hosting con el procedimiento de la sección 5.1.4. En la versión desplegada se observa un aviso rojo "Invalid PrimeUI License" en la esquina inferior derecha, porque el archivo `.env.production` no define la clave de licencia de PrimeVue (`VITE_PRIME_UI_LICENSE_KEY`). La clave se agregó a la compilación de producción en el Sprint 4 (commit `10d889e`) y el aviso ya no aparece desde la versión `v2.2.0` (sección 5.2.4.7).
 
@@ -7179,9 +7185,7 @@ Durante el Sprint 3 el trabajo de despliegue se centró en preparar la publicaci
 
 ![Comprobación de estado del API publicado](../../assets/chapther-5/sprint-4/deployment/19-azure-api-health.png)
 
-La documentación Scalar publicada y el despliegue automático que se agregó después se muestran en las secciones 5.2.4.6 y 5.2.4.7.
-
-🟢 **Pendiente:** capturas del portal de Azure (grupo de recursos, máquina virtual, reglas de red y nombre DNS). Esta evidencia es requisito de AV2 y corresponde a la task T-20 del Sprint Backlog 3.
+La documentación Scalar publicada y el despliegue automático que se agregó después se muestran en las secciones 5.2.4.6 y 5.2.4.7. Esta evidencia corresponde a la task T-20 del Sprint Backlog 3.
 
 ##### 5.2.3.8. Team Collaboration Insights during Sprint
 
