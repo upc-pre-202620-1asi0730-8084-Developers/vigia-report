@@ -694,7 +694,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <br><em>— AV1:</em> Documentó el Sprint Backlog y las evidencias de desarrollo, ejecución y despliegue del Sprint 1, dejando trazabilidad de las tareas cumplidas por el equipo.
             <br><em>— TB1:</em> Adaptándose ágilmente a la redistribución de tareas, completó la implementación frontend del Bounded Context "Gestión de Pedidos y Despacho", y alcanzó las metas de corrección estadística en el análisis de las entrevistas.
             <br><em>— AV2:</em> Cumplió su meta de pedidos y despachos en la rama <code>feature/Order-management-and-dispatch</code>, con 43 commits siguiendo Conventional Commits.
-            <br><em>— TB2:</em> Integró a <code>develop</code> 11 commits del Sprint 4 (5 en el API y 6 en la Web Application), con los que dejó implementadas la historia US-05 y la historia arrastrada TS-02, en revisión al corte, y registró 13 commits en el informe al 29 de noviembre, antes de la consolidación final.
+            <br><em>— TB2:</em> Integró a <code>develop</code> 11 commits del Sprint 4 (5 en el API y 6 en la Web Application), con los que completó la historia US-05, correspondiente a la emisión de guías de remisión y asignación de transportistas, y la historia TS-02, correspondiente al registro de pesaje de los materiales. Ambas historias fueron verificadas mediante pruebas HTTP locales y registradas como Done en el Sprint Backlog. Asimismo, registró 13 commits en el informe al 29 de noviembre, antes de la consolidación final.
           </li>
           <br>
           <li><strong>Ramos Cerdán, Elías Daniel</strong>
@@ -3146,7 +3146,7 @@ El segundo es una corrección en el orden de resolución de un caso de discrepan
 
 *Nota.* Elaborado por el equipo de Trazza Labs en la herramienta Miro. Muestra la apertura automática del caso, la consolidación de la evidencia de los tres tramos, la generación del reporte de sustento, la determinación de responsabilidad con el modelo de lectura de la línea de tiempo consolidada, y el cierre del caso.
 
-Link del tablero colaborativo en Miro: [Event Storming en Miro](https://miro.com/app/board/uXjVHmvI2_I=/?share_link_id=10349296586)
+Link del tablero colaborativo en Miro: https://miro.com/app/board/uXjVHmvI2_I=/
 
 #### 4.6.2. Software Architecture Context Diagram
 
@@ -6964,8 +6964,8 @@ En el Sprint 3 la ejecución del producto se evidencia en dos frentes: la Web Ap
 **Figura 9.** Captura del video de navegación: registro de una unidad de transporte con su dispositivo GPS.
 
 [![Captura del video de navegación del Sprint 3](../../assets/chapther-5/sprint-3/video-product-navigation-sprint-3.jpg)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a649_upc_edu_pe/IQB_r5IbM-2PRJNwhdLZ9fTgAXLsQxg_BtZU9H57rRS-48w)
-
-**URL en Microsoft Stream:** [Ver video en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a649_upc_edu_pe/IQB_r5IbM-2PRJNwhdLZ9fTgAXLsQxg_BtZU9H57rRS-48w) *(visible con cuenta UPC)*
+![img.png](../../assets/chapther-5/img.png)
+link del video: https://sl1nk.com/7271dqv
 
 ##### 5.2.3.6. Services Documentation Evidence for Sprint Review
 
@@ -6973,7 +6973,7 @@ En el Sprint 3 se implementó la primera versión del RESTful API de Vigía en e
 
 **Repositorio de Web Services:** https://github.com/upc-pre-202620-1asi0730-8084-Developers/vigia-platform
 
-**URL de la documentación desplegada:** https://vigia-api-8084.northcentralus.cloudapp.azure.com/scalar/v1, y el documento OpenAPI en https://vigia-api-8084.northcentralus.cloudapp.azure.com/openapi/v1.json. 🟢 *Verificar: el servidor no respondió a las comprobaciones del 26/11/2026 y del 28/11/2026.*
+**URL de la documentación desplegada:** https://vigia-api-8084.northcentralus.cloudapp.azure.com/scalar/v1, y el documento OpenAPI en https://vigia-api-8084.northcentralus.cloudapp.azure.com/openapi/v1.json.
 
 **URL de la documentación (entorno local):** `http://localhost:5125/scalar/v1`, y el documento OpenAPI en `/openapi/v1.json`.
 
@@ -7146,7 +7146,7 @@ Durante el Sprint 3 el trabajo de despliegue se centró en preparar la publicaci
 | Frontend Web Application v2.1.0 | Firebase Hosting | https://vigia-frontend-8084.web.app | `vigia-web-application` | Desplegado (etiqueta `v2.1.0`) |
 | Web Services (RESTful API) v1.0.0 | Máquina virtual Ubuntu en Azure (Docker Compose, MySQL y Caddy para HTTPS) | https://vigia-api-8084.northcentralus.cloudapp.azure.com | `vigia-platform` | Configurado (etiqueta `v1.0.0`); disponibilidad por verificar |
 
-**Web Application v2.0.0.** La versión 2.0.0 se integró a `develop` mediante la rama `release/v2.0.0`, siguiendo GitFlow, y se publicó en Firebase Hosting con el procedimiento de la sección 5.1.4. En la versión desplegada se observa un aviso rojo "Invalid PrimeUI License" en la esquina inferior derecha, porque el archivo `.env.production` no define la clave de licencia de PrimeVue (`VITE_PRIME_UI_LICENSE_KEY`). 🟢 *Pendiente: corregir la configuración y volver a publicar; el aviso seguía visible el 26/11/2026.*
+**Web Application v2.0.0.** La versión 2.0.0 se integró a `develop` mediante la rama `release/v2.0.0`, siguiendo GitFlow, y se publicó en Firebase Hosting con el procedimiento de la sección 5.1.4. En la versión desplegada se observa un aviso rojo "Invalid PrimeUI License" en la esquina inferior derecha, porque el archivo `.env.production` no define la clave de licencia de PrimeVue (`VITE_PRIME_UI_LICENSE_KEY`). La clave se agregó a la compilación de producción en el Sprint 4 (commit `10d889e`) y el aviso ya no aparece desde la versión `v2.2.0` (sección 5.2.4.7).
 
 **Preparación del despliegue del RESTful API.** El API quedó configurado para desplegarse sin cambios de código en los siguientes puntos:
 
@@ -7165,9 +7165,23 @@ Durante el Sprint 3 el trabajo de despliegue se centró en preparar la publicaci
 4. Aplicar las migraciones de Entity Framework Core a la base de datos de producción antes de iniciar la nueva versión del API (`dotnet ef database update` o un script generado con `dotnet ef migrations script`), porque el arranque en producción no aplica migraciones ni datos de ejemplo.
 5. Verificar la documentación OpenAPI desplegada y registrar aquí las capturas.
 
-🟢 *Verificar: el servidor no respondió a las comprobaciones del 26/11/2026 y del 28/11/2026.*
+**Evidencia del despliegue en Azure.** Las capturas siguientes se tomaron el 30/11/2026 en la máquina virtual `vm-vigia-api`, con la configuración preparada en este Sprint ya en funcionamiento. Los contenedores se administran con Docker Compose desde `/opt/vigia/deploy/azure`.
 
-🟢 **Pendiente:** agregar las capturas de cada paso del despliegue (creación de la máquina virtual y sus recursos en Azure, configuración de variables de entorno y verificación). Esta evidencia es requisito de AV2 y corresponde a la task T-20 del Sprint Backlog 3.
+**Figura 1.** Contenedores en ejecución: el API (`vigia-api`), MySQL 8.4 con su comprobación de salud y Caddy, que publica los puertos 80 y 443 y gestiona el certificado HTTPS del dominio.
+
+![Contenedores del API, MySQL y Caddy en la máquina virtual](../../assets/chapther-5/sprint-3/deployment/s3-05-vm-contenedores.png)
+
+**Figura 2.** Variables de entorno definidas en `deploy/azure/.env`. Se muestran solo los nombres: el archivo solo lo puede leer el administrador de la máquina y las contraseñas no se guardan en el repositorio.
+
+![Nombres de las variables de entorno del despliegue](../../assets/chapther-5/sprint-3/deployment/s3-06-variables-entorno.png)
+
+**Figura 3.** Comprobación de estado del API publicado en `https://vigia-api-8084.northcentralus.cloudapp.azure.com/health`.
+
+![Comprobación de estado del API publicado](../../assets/chapther-5/sprint-4/deployment/19-azure-api-health.png)
+
+La documentación Scalar publicada y el despliegue automático que se agregó después se muestran en las secciones 5.2.4.6 y 5.2.4.7.
+
+🟢 **Pendiente:** capturas del portal de Azure (grupo de recursos, máquina virtual, reglas de red y nombre DNS). Esta evidencia es requisito de AV2 y corresponde a la task T-20 del Sprint Backlog 3.
 
 ##### 5.2.3.8. Team Collaboration Insights during Sprint
 
@@ -7287,7 +7301,18 @@ Para el cierre del proyecto en el Sprint 4 (TB2), el equipo elaboró la matriz *
 7. **Planificación S4, Usabilidad y Keynote:** definición de Sprint Planning 4, matriz LACX y Sprint Backlog 4 (`S4-01`–`S4-03`), actualización de flujos/usabilidad (`S4-05`) y presentación final (`S4-06`).
 8. **Landing, Reporte TB2 y Videos:** consolidación final del informe y publicación del Landing Page (liderados por Leonardo López, `S4-11`–`S4-15`), junto con la producción de videos finales, evidencia de ejecución y coordinación de la exposición (con liderazgo operativo de Elías Ramos en `S4-16`–`S4-18`).
 
-En esta etapa cada líder de Bounded Context participa tanto en backend (`vigia-platform`) como en frontend (`vigia-web-application`), coordinando contratos con el resto del equipo. De manera específica: (a) **Fabián Jesus Sandoval Cueto** asume un **doble contexto** técnico (*Fleet & Device Registry* y *Transit Traceability*) además de la integración y despliegue; (b) **Mathias Andree Cárdenas Huaman** (`Usuario353`) trabaja de forma **separada del horario de la PC compartida**, entregando *Site Reception & Verification*, la planificación del Sprint 4, usabilidad/wireflows y el Keynote en ramas independientes; y (c) **Elizabeth Noelia Apaza Bocanegra** (`ApazaEN`) figura sin asignación operativa (`—`) en el Sprint 4, manteniéndose intactos sus créditos por el trabajo entregado en AV1, TB1 y AV2.
+
+En esta etapa, cada líder de Bounded Context participa tanto en backend (`vigia-platform`) como en frontend (`vigia-web-application`), coordinando la integración de los servicios y funcionalidades con el resto del equipo. La distribución de responsabilidades durante el Sprint 4 se establece de la siguiente manera:
+
+- **Fabián Jesus Sandoval Cueto:** lidera los Bounded Contexts *Fleet & Device Registry* y *Transit Traceability*, además de coordinar la integración de los servicios, la arquitectura de software y el despliegue de la solución.
+
+- **Leonardo Gabriel López Torres:** lidera el Bounded Context *Order Management & Dispatch*, abarcando la gestión de pedidos, verificación del pesaje y emisión de guías de remisión digitales. Asimismo, coordina la actualización del Landing Page y la consolidación del informe final del TB2.
+
+- **Elías Daniel Ramos Cerdán:** lidera el Bounded Context *Discrepancy & Evidence Management*, abarcando la gestión de discrepancias, almacenamiento de evidencias fotográficas y generación de reportes PDF. Asimismo, participa en las mejoras de internacionalización y accesibilidad, las correcciones del informe y la producción de los videos finales del proyecto.
+
+- **Mathias Andree Cárdenas Huaman:** lidera el Bounded Context *Site Reception & Verification*, abarcando la recepción y comparación de cantidades de materiales. Asimismo, coordina la planificación del Sprint 4, las mejoras de usabilidad, la actualización de los wireflows y la elaboración del Keynote final.
+
+- **Elizabeth Noelia Apaza Bocanegra:** no cuenta con una asignación operativa durante el Sprint 4, manteniéndose sus contribuciones realizadas en las entregas AV1, TB1 y AV2.
 
 | Team Member (Last Name, First Name) | GitHub Username | Order Mgmt & Dispatch | Fleet & Device Registry | Transit Traceability | Site Reception & Verification | Discrepancy & Evidence | Integración, Despliegue y Scalar | Planificación S4, Usabilidad y Keynote | Landing, Reporte TB2 y Videos |
 |---|---|---|---|---|---|---|---|---|---|
@@ -7451,7 +7476,7 @@ La tabla lista los 42 commits propios (sin commits de fusión) integrados en `de
 
 En el Sprint 4 se completó en `develop` el flujo que va del pedido de materiales al caso de discrepancia: el residente solicita materiales; el responsable de almacén registra el pesaje neto, emite la guía de despacho y confirma la salida; el traslado se sigue con reportes GPS; y el residente verifica la recepción y, si hay diferencias, abre un caso con evidencia fotográfica.
 
-Las capturas se tomaron el 26 de noviembre de 2026 sobre una **ejecución local** de la rama `develop` (`vigia-platform` `db41a4d`, `vigia-web-application` `7440ab6`, `vigia-website` `06e86aa`), con una base de datos MySQL temporal, cuentas locales de demostración y datos de muestra. Estas versiones todavía no están publicadas (sección 5.2.4.7).
+Las capturas se tomaron el 26 de noviembre de 2026 sobre una **ejecución local** de la rama `develop` (`vigia-platform` `db41a4d`, `vigia-web-application` `7440ab6`, `vigia-website` `06e86aa`), con una base de datos MySQL temporal, cuentas locales de demostración y datos de muestra. En esa fecha estas versiones aún no estaban publicadas; el mismo flujo ejecutado en producción se muestra más abajo, en las figuras 17 a 41.
 
 **Responsable de almacén**
 
@@ -7525,6 +7550,118 @@ Las capturas se tomaron el 26 de noviembre de 2026 sobre una **ejecución local*
 
 ![Formulario de solicitud de suscripción en la versión de develop](../../assets/chapther-5/sprint-4/execution/landing-contacto.jpg)
 
+**Flujo del Sprint Goal en producción (30/11/2026)**
+
+Después de publicar las versiones del Sprint (sección 5.2.4.7) se repitió el flujo completo sobre la Web Application en Firebase Hosting y el API en Azure, con las cuentas de la empresa de demostración: Carlos Mendoza como residente de obra y Miguel Rojas como responsable de almacén. Las capturas se tomaron entre las 18:28 y las 19:58 (hora de Lima) con la Web Application `v2.2.1` y el API `v1.1.1`. Los detalles de interfaz observados durante esta revisión (historial del pedido en inglés, horas en UTC, enlaces subrayados en pesaje y guía, entre otros) se corrigieron en la versión `v2.3.0`, publicada esa misma noche.
+
+*Pedido rechazado.* El residente registró primero, por error, un pedido de 10 bolsas de cemento en lugar de 100. El responsable de almacén lo rechazó; el cambio de estado queda en el historial y el residente lo ve en su lista antes de registrar el pedido correcto.
+
+**Figura 17.** Pedido de 10 bolsas de cemento registrado por el residente.
+
+![Pedido de 10 bolsas de cemento registrado por el residente](../../assets/chapther-5/sprint-4/execution/01-pedido-10-detalle.png)
+
+**Figura 18.** El responsable de almacén revisa el pedido y puede aprobarlo, solicitar cambios o rechazarlo.
+
+![El responsable de almacén revisa el pedido](../../assets/chapther-5/sprint-4/execution/02a-pedido-10-revision.png)
+
+**Figura 19.** Pedido rechazado y registrado en el historial.
+
+![Pedido rechazado](../../assets/chapther-5/sprint-4/execution/02b-pedido-10-rechazado.png)
+
+**Figura 20.** Lista de solicitudes del residente con el pedido rechazado.
+
+![Lista de solicitudes del residente](../../assets/chapther-5/sprint-4/execution/03a-solicitudes-lista.png)
+
+*Pedido aprobado.* El residente registró un nuevo pedido de 100 bolsas para Residencial Los Álamos, que el responsable de almacén revisó y aprobó.
+
+**Figura 21.** Formulario del pedido de 100 bolsas de cemento Portland.
+
+![Formulario del pedido de 100 bolsas](../../assets/chapther-5/sprint-4/execution/03b-pedido-100-formulario.png)
+
+**Figura 22.** Pedido registrado en estado Pendiente.
+
+![Pedido registrado en estado Pendiente](../../assets/chapther-5/sprint-4/execution/04-pedido-100-detalle.png)
+
+**Figura 23.** El pedido aparece pendiente en la bandeja del responsable de almacén.
+
+![Pedido pendiente en la bandeja del responsable de almacén](../../assets/chapther-5/sprint-4/execution/05a-solicitudes-pendiente.png)
+
+**Figura 24.** Revisión del pedido de 100 bolsas.
+
+![Revisión del pedido de 100 bolsas](../../assets/chapther-5/sprint-4/execution/05b-pedido-100-revision.png)
+
+**Figura 25.** Pedido aprobado, con los cambios de estado en el historial.
+
+![Pedido aprobado](../../assets/chapther-5/sprint-4/execution/05c-pedido-100-aprobado.png)
+
+*Despacho, unidad y pesaje.* Con el pedido aprobado se creó el despacho DS-1. La guía no puede emitirse mientras el despacho no tenga una unidad asignada y un pesaje vigente; por eso primero se asignó el camión BXR-728 y luego se registró un peso neto de 4243,5 kg frente a 4250 kg esperados (100 bolsas de 42,5 kg), dentro de la tolerancia de 20 kg.
+
+**Figura 26.** Lista de despachos antes de registrar el primero.
+
+![Lista de despachos vacía](../../assets/chapther-5/sprint-4/execution/06a-despachos-lista.png)
+
+**Figura 27.** Formulario de nuevo despacho.
+
+![Formulario de nuevo despacho](../../assets/chapther-5/sprint-4/execution/06b-despacho-a-formulario.png)
+
+**Figura 28.** Despacho DS-1 creado en estado En preparación, todavía sin pesaje ni guía.
+
+![Despacho DS-1 en preparación](../../assets/chapther-5/sprint-4/execution/06c-despacho-a-creado.png)
+
+**Figura 29.** Acceso al pesaje desde la lista de despachos.
+
+![Acceso al pesaje desde la lista de despachos](../../assets/chapther-5/sprint-4/execution/07a-despachos-ver-pesaje.png)
+
+**Figura 30.** El pesaje no se habilita mientras el despacho no tenga vehículo.
+
+![Pesaje sin vehículo asignado](../../assets/chapther-5/sprint-4/execution/07b-pesaje-sin-vehiculo.png)
+
+**Figura 31.** Selección de la unidad BXR-728.
+
+![Selección de la unidad BXR-728](../../assets/chapther-5/sprint-4/execution/07c-pesaje-vehiculo-seleccionado.png)
+
+**Figura 32.** La guía informa los requisitos pendientes: vehículo asignado y pesaje dentro de la tolerancia.
+
+![Guía con requisitos pendientes](../../assets/chapther-5/sprint-4/execution/07d-guia-requisitos-pendientes.png)
+
+**Figura 33.** Unidad asignada y formulario de pesaje habilitado.
+
+![Unidad asignada y formulario de pesaje](../../assets/chapther-5/sprint-4/execution/07e-pesaje-vehiculo-asignado.png)
+
+**Figura 34.** Pesaje registrado: 4243,5 kg, diferencia de −6,5 kg, dentro de la tolerancia.
+
+![Pesaje registrado dentro de la tolerancia](../../assets/chapther-5/sprint-4/execution/08-pesaje-a-registrado.png)
+
+*Guía, salida y seguimiento.* Con el pesaje vigente se emitió la guía GD-00000001 para el conductor Jorge Quispe de Transportes Andinos SAC. Al confirmar la salida desde el Almacén Central Lurín se vinculó el GPS GPS-VG-0101 del camión, y las posiciones que envió el dispositivo se ven en el mapa de seguimiento (las solicitudes al API se muestran en la sección 5.2.4.6).
+
+**Figura 35.** Formulario de emisión de la guía con el conductor y la empresa de transporte.
+
+![Formulario de emisión de la guía](../../assets/chapther-5/sprint-4/execution/09a-guia-a-formulario.png)
+
+**Figura 36.** Guía GD-00000001 emitida y despacho autorizado; la guía conserva la carga, el vehículo y el pesaje.
+
+![Guía GD-00000001 emitida](../../assets/chapther-5/sprint-4/execution/09b-guia-a-emitida.png)
+
+**Figura 37.** Inicio de traslado con el GPS vinculado al despacho.
+
+![Inicio de traslado](../../assets/chapther-5/sprint-4/execution/10a-salida-a-formulario.png)
+
+**Figura 38.** Almacén de origen, llegada estimada y ruta prevista en el mapa.
+
+![Ruta prevista desde el Almacén Central Lurín](../../assets/chapther-5/sprint-4/execution/10b-salida-a-ruta.png)
+
+**Figura 39.** Salida confirmada; el traslado queda disponible para el seguimiento y para la obra de destino.
+
+![Salida confirmada](../../assets/chapther-5/sprint-4/execution/10c-salida-a-confirmada.png)
+
+**Figura 40.** Seguimiento del traslado recién iniciado, todavía sin posiciones.
+
+![Seguimiento del traslado en tránsito](../../assets/chapther-5/sprint-4/execution/10d-seguimiento-a-en-transito.png)
+
+**Figura 41.** Seguimiento con las dos posiciones recibidas del GPS: 2,3 km recorridos y sin alertas.
+
+![Seguimiento con posiciones del GPS](../../assets/chapther-5/sprint-4/execution/12-gps-a-mapa.png)
+
 **Verificación automatizada (ejecución local del 26/11/2026).** Se ejecutaron los scripts de verificación del repositorio `vigia-platform` contra el API local:
 
 | Alcance | Script | Comprobaciones HTTP aprobadas |
@@ -7541,7 +7678,9 @@ Las capturas se tomaron el 26 de noviembre de 2026 sobre una **ejecución local*
 
 En la Web Application pasaron las 34 pruebas unitarias (`node --test scripts/*.test.mjs`) y la compilación con Vite terminó sin errores. Dos scripts no se completaron: `verify-contact-requests.py` envía el campo `email` al iniciar sesión, mientras que el API espera `username`; y `verify-role-access.py` se detiene en `POST /api/v1/contact-requests`, un endpoint público incorporado el 26/11/2026.
 
-🟢 **Pendiente:** actualizar los dos scripts señalados y agregar el enlace al video que muestra la navegación y la ejecución, publicado en Microsoft Stream.
+### Sprint 4 evidence video:
+![img.png](../../assets/chapther-5/img.png)
+https://sl1nk.com/5ekfwxj
 
 ##### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
@@ -7551,9 +7690,9 @@ El RESTful API se documenta con OpenAPI y se consulta de forma interactiva con S
 
 **Documentación (ejecución local):** `http://localhost:5125/scalar/v1`, y el documento OpenAPI en `http://localhost:5125/openapi/v1.json`.
 
-**Documentación desplegada:** https://vigia-api-8084.northcentralus.cloudapp.azure.com/scalar/v1 corresponde a la versión `v1.0.0`; los endpoints del Sprint 4 todavía no se publican y el servidor no respondió el 28/11/2026 (sección 5.2.4.7).
+**Documentación desplegada:** https://vigia-api-8084.northcentralus.cloudapp.azure.com/scalar. Desde el 30/11/2026 publica los endpoints del Sprint 4; la versión vigente es `v1.2.0` (sección 5.2.4.7).
 
-**Commits de documentación del Sprint:** `c7b9966` (autenticación Bearer en Scalar), `ce0eee6` (autenticación heredada en OpenAPI y límites por rol), `efc241d` y `d420e6c` (revisiones de flota, geocercas y telemetría) y `b2c0c60` (prioridades de integración).
+**Commits de documentación del Sprint:** `c7b9966` (autenticación Bearer en Scalar), `ce0eee6` (autenticación heredada en OpenAPI y límites por rol), `efc241d` y `d420e6c` (revisiones de flota, geocercas y telemetría) y `b2c0c60` (prioridades de integración). Las versiones publicadas corresponden a los merges `a5675f0` (`v1.1.0`), `333ddca` (`v1.1.1`) y `48c7a3c` (`v1.2.0`) en `main`.
 
 Los códigos de la columna *Respuestas* son los declarados en el documento OpenAPI. Los endpoints protegidos responden además `401` sin token válido y `403` o `404` cuando el rol o el proyecto no corresponden.
 
@@ -7900,15 +8039,60 @@ Respuesta (extracto):
 
 ![Rol sin permiso rechazado con 403. (Evidencia registrada por el equipo en vigia-platform.)](../../assets/chapther-5/sprint-4/services/scalar-warehouse-users-403.jpg)
 
+###### Interacción con la documentación desplegada (30/11/2026)
+
+Las siguientes capturas se tomaron sobre la documentación publicada en Azure, con los datos del flujo descrito en la sección 5.2.4.5: el despacho DS-1, la unidad BXR-728 con el GPS `GPS-VG-0101` y el traslado que salió del Almacén Central Lurín hacia Residencial Los Álamos. Se inició sesión con la cuenta del responsable de almacén mediante `POST /api/v1/authentication/sign-in` y el token se registró como Bearer en Scalar; el token y la contraseña no aparecen en las imágenes.
+
+**Figura 10.** Autenticación Bearer configurada en Scalar con el token de la sesión (oculto).
+
+![Autenticación Bearer configurada en Scalar](../../assets/chapther-5/sprint-4/services/11a-scalar-autenticacion-bearer.png)
+
+**Figura 11.** `POST /api/v1/telemetry/reports` con la primera posición del GPS (−12.2700, −76.8740, 35 km/h). La respuesta `200` indica que el reporte se aceptó (`accepted`), que se asoció al traslado activo (`tracked`, `routeId: 1`) y que el recorrido sigue en estado `IN_TRANSIT`. Al no enviar `timestamp`, el API registra la hora de recepción.
+
+![Primera posición del GPS enviada al API](../../assets/chapther-5/sprint-4/services/11b-gps-a-scalar-posicion-1.png)
+
+**Figura 12.** Segunda posición del mismo dispositivo (−12.2550, −76.8880, 42 km/h), aceptada con la misma respuesta.
+
+![Segunda posición del GPS enviada al API](../../assets/chapther-5/sprint-4/services/11c-gps-a-scalar-posicion-2.png)
+
+**Figura 13.** `GET /api/v1/vehicles/{id}` con `id = 3`. La unidad BXR-728 aparece vinculada al GPS (`isGpsPaired: true`) y `currentPos` ya muestra la última posición recibida.
+
+![Consulta de la unidad BXR-728](../../assets/chapther-5/sprint-4/services/13-scalar-vehiculo-bxr728.png)
+
+**Figura 14.** `GET /api/v1/geofences`: geocerca del almacén (`WAREHOUSE`, radio de 200 m) y de la obra (`JOB_SITE`), con su punto central.
+
+![Consulta de geocercas](../../assets/chapther-5/sprint-4/services/14-scalar-geocercas.png)
+
+**Figura 15.** `GET /api/v1/dispatches/{dispatchId}/departure` con `dispatchId = 1`. Devuelve el GPS vinculado, los almacenes de origen disponibles y la obra de destino; `canPlan` es `false` porque la salida de DS-1 ya fue confirmada.
+
+![Consulta de la salida del despacho DS-1](../../assets/chapther-5/sprint-4/services/15-scalar-salida-despacho.png)
+
+**Figura 16.** `GET /api/v1/routes/{routeId}` con `routeId = 1` (primera parte de la respuesta): unidad, origen, destino con su radio y ruta prevista (`plannedPath`).
+
+![Detalle de la ruta, primera parte](../../assets/chapther-5/sprint-4/services/16a-scalar-ruta-detalle.png)
+
+**Figura 17.** Segunda parte de la misma respuesta: las dos posiciones con su hora de reporte, `alerts` vacío, estado `IN_TRANSIT` y seguimiento por dispositivo (`trackingSource: DEVICE`).
+
+![Detalle de la ruta, posiciones recibidas](../../assets/chapther-5/sprint-4/services/16b-scalar-ruta-posiciones.png)
+
+**Figura 18.** `GET /api/v1/routes/{routeId}/alerts` con `routeId = 1`. La respuesta `200` con una lista vacía confirma que las posiciones no generaron desvíos ni detenciones.
+
+![Alertas de la ruta](../../assets/chapther-5/sprint-4/services/17-scalar-ruta-alertas.png)
+
+**Figura 19.** Reporte de un dispositivo no registrado (`GPS-XX-9989`). El API responde `200` con `accepted: false`, `recorded: true` y `reason: UNPAIRED_DEVICE`: el evento se guarda para auditoría, pero no se aplica a ninguna unidad ni recorrido.
+
+![Reporte de un GPS no registrado](../../assets/chapther-5/sprint-4/services/18-scalar-gps-no-registrado.png)
+
 ##### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
-Esta sección resume el estado de despliegue de los tres productos al 28 de noviembre de 2026. Durante el Sprint 4 se preparó la publicación, pero **todavía no se ha publicado una versión nueva**: el trabajo del Sprint está integrado en `develop` y las versiones públicas corresponden al 14 de noviembre de 2026.
+Durante el Sprint 4 se prepararon y publicaron las versiones finales de los tres productos. Hasta el 28 de noviembre de 2026 el trabajo del Sprint estaba integrado en `develop` y las versiones públicas eran las del 14 de noviembre; el 30 de noviembre se cerraron los releases con GitFlow, se publicaron la Web Application y el Landing Page, y el API quedó con despliegue automático desde la rama `main`.
 
-| Producto | Plataforma | URL pública | Versión publicada | Estado al 28/11/2026 |
+| Producto | Plataforma | URL pública | Versión publicada | Estado al 30/11/2026 |
 |---|---|---|---|---|
-| Landing Page | GitHub Pages | https://upc-pre-202620-1asi0730-8084-developers.github.io/vigia-website/ | `v1.1.0` (`a327eb1`) | Disponible; sin el formulario de contacto de `develop` |
-| Frontend Web Application | Firebase Hosting | https://vigia-frontend-8084.web.app | `v2.1.0` | Disponible; muestra el aviso de licencia de PrimeUI y aún no incluye los enlaces de términos y privacidad del pie de página (`a942a3f`) |
-| Web Services (RESTful API) | Máquina virtual en Azure | https://vigia-api-8084.northcentralus.cloudapp.azure.com | `v1.0.0` | No respondió a las comprobaciones del 26/11/2026 y del 28/11/2026 |
+| Landing Page | GitHub Pages (rama `main`, carpeta `/docs`) | https://upc-pre-202620-1asi0730-8084-developers.github.io/vigia-website/ | `v1.2.0` (`2c32876`) | Disponible, con el formulario de contacto conectado al API |
+| Frontend Web Application | Firebase Hosting | https://vigia-frontend-8084.web.app | `v2.3.0` (`b89648c`) | Disponible; consume el API desplegado en Azure |
+| Frontend Web Application | GitHub Pages | https://upc-pre-202620-1asi0730-8084-developers.github.io/vigia-web-application/ | `v2.3.0` (`b89648c`) | Disponible; se publica con GitHub Actions en cada merge a `main` |
+| Web Services (RESTful API) | Máquina virtual Ubuntu en Azure (Docker Compose con MySQL 8.4 y Caddy) | https://vigia-api-8084.northcentralus.cloudapp.azure.com | `v1.2.0` (`48c7a3c`) | Disponible; `/health` responde `200` y la documentación Scalar está en `/scalar` |
 
 **Preparación realizada en el Sprint 4.**
 
@@ -7916,6 +8100,23 @@ Esta sección resume el estado de despliegue de los tres productos al 28 de novi
 - Política CORS del API ampliada con el origen del Landing Page en GitHub Pages.
 - Configuración de la clave de PrimeUI para la compilación de producción de la Web Application (commit `10d889e`).
 - Autenticación Bearer en la documentación Scalar (commit `c7b9966`).
+
+**Publicación del 30/11/2026.**
+
+1. **Respaldo.** Antes de cambiar la versión del API se descargó un respaldo de la base de datos MySQL, del archivo de configuración y de las claves de Data Protection de la máquina virtual, y se restauró en una base local para comprobar que el respaldo era utilizable.
+2. **Releases con GitFlow.** Cada producto se publicó desde una rama `release/*` que se integró en `main` con su etiqueta y volvió a `develop`. Los errores detectados en producción se corrigieron con ramas `hotfix/*` creadas desde `main`.
+
+   | Repositorio | Versiones publicadas en el Sprint 4 | Merge en `main` |
+   |---|---|---|
+   | `vigia-platform` | `v1.1.0`, `v1.1.1` (hotfix: fecha del pedido anterior a hoy) y `v1.2.0` | `a5675f0`, `333ddca`, `48c7a3c` |
+   | `vigia-web-application` | `v2.2.0`, `v2.2.1` (hotfix: fecha del pedido anterior a hoy) y `v2.3.0` | `5954ccc`, `3d3ffbf`, `b89648c` |
+   | `vigia-website` | `v1.2.0` | `2c32876` |
+
+3. **Despliegue automático del API.** En la máquina virtual se clonó el repositorio en `/opt/vigia` y se instaló el script `deploy/azure/update.sh` (commit `88f4759`) como servicio de `systemd` con un temporizador que revisa la rama `main` cada 5 minutos. Cuando aparece un commit nuevo, el script guarda un respaldo de MySQL (conserva los últimos 10), construye la imagen, aplica las migraciones, reinicia el contenedor del API y comprueba `/health`. Si la comprobación falla, el commit queda marcado y no se vuelve a intentar hasta que llegue uno nuevo. La versión `v1.2.0` se desplegó de esta forma a las 20:40 (hora de Lima), sin entrar a la máquina virtual.
+4. **Web Application.** La versión de producción se compila con `npm run build`, que toma la URL del API desde `.env.production`, y se publica en Firebase Hosting con `firebase deploy --only hosting --project vigia-frontend-8084`. La copia en GitHub Pages se publica sola con el workflow del repositorio al recibir el merge en `main`.
+5. **Landing Page.** GitHub Pages publica la carpeta `/docs` de la rama `main` al integrar el release.
+
+**Estado previo (26/11/2026).** Las figuras 1 a 3 muestran los productos antes de la publicación del Sprint.
 
 **Figura 1.** Ejecuciones de GitHub Pages del repositorio `vigia-website`; la más reciente es del 14 de noviembre.
 
@@ -7929,7 +8130,39 @@ Esta sección resume el estado de despliegue de los tres productos al 28 de novi
 
 ![Web Application publicada en Firebase Hosting, capturada el 26/11/2026](../../assets/chapther-5/sprint-4/deployment/deployed-webapp.jpg)
 
-🟢 **Pendiente:** publicar las versiones finales de los tres productos, verificar el API en Azure y agregar las capturas de la migración, el despliegue y la verificación (tasks `S4-10` y `S4-11`).
+**Versiones publicadas (30/11/2026).**
+
+**Figura 4.** El API desplegado en Azure responde la comprobación de estado.
+
+![Comprobación de estado del API en Azure](../../assets/chapther-5/sprint-4/deployment/19-azure-api-health.png)
+
+**Figura 5.** Web Application `v2.3.0` en Firebase Hosting, con la nueva pantalla de inicio de sesión.
+
+![Web Application v2.3.0 en Firebase Hosting](../../assets/chapther-5/sprint-4/deployment/20-firebase-frontend.png)
+
+**Figura 6.** La misma versión publicada en GitHub Pages.
+
+![Web Application v2.3.0 en GitHub Pages](../../assets/chapther-5/sprint-4/deployment/21-github-pages-frontend.png)
+
+**Figura 7.** Landing Page `v1.2.0` en GitHub Pages.
+
+![Landing Page v1.2.0 en GitHub Pages](../../assets/chapther-5/sprint-4/deployment/22-github-pages-landing.png)
+
+**Figura 8.** Etiquetas del repositorio `vigia-platform`, de `v1.0.0` a `v1.2.0`.
+
+![Etiquetas del repositorio vigia-platform](../../assets/chapther-5/sprint-4/deployment/23a-tags-backend.png)
+
+**Figura 9.** Etiquetas del repositorio `vigia-web-application`, de `v2.0.0` a `v2.3.0`.
+
+![Etiquetas del repositorio vigia-web-application](../../assets/chapther-5/sprint-4/deployment/23b-tags-frontend.png)
+
+**Figura 10.** Etiquetas del repositorio `vigia-website`, de `v1.0.0` a `v1.2.0`.
+
+![Etiquetas del repositorio vigia-website](../../assets/chapther-5/sprint-4/deployment/23c-tags-landing.png)
+
+**Figura 11.** Temporizador del despliegue automático y registro de la publicación de `v1.2.0` en la máquina virtual: inicio del despliegue, respaldo de la base de datos y confirmación. Las horas del registro están en UTC (01:39 a 01:40 del 1 de diciembre equivalen a 20:39 a 20:40 del 30 de noviembre en Lima).
+
+![Despliegue automático del API en la máquina virtual](../../assets/chapther-5/sprint-4/deployment/24-vm-despliegue-automatico.png)
 
 ##### 5.2.4.8. Team Collaboration Insights during Sprint
 
@@ -8526,9 +8759,9 @@ Este anexo consolida, para cada entrega del proyecto, el enlace privado al video
 
 | Entrega | Nombre del archivo | Enlace (Microsoft Stream) |
 |---|---|---|
-| AV1 | `upc-pre-202620-1asi0730-8084-trazzalabs-expo-av1.mp4` |  🟢 *t.ly/_9JKL* |
-| TB1 | `upc-pre-202620-1asi0730-8084-trazzalabs-expo-tb1.mp4` |  🟢 *t.ly/yJChj* |
-| AV2 | `upc-pre-202620-1asi0730-8084-trazzalabs-expo-av2.mp4` |  🟢 *t.ly/COUlL* |
+| AV1 | `upc-pre-202620-1asi0730-8084-trazzalabs-expo-av1.mp4` | https://t.ly/_9JKL |
+| TB1 | `upc-pre-202620-1asi0730-8084-trazzalabs-expo-tb1.mp4` | https://t.ly/yJChj |
+| AV2 | `upc-pre-202620-1asi0730-8084-trazzalabs-expo-av2.mp4` | https://t.ly/COUlL |
 | TB2 | `upc-pre-202620-1asi0730-8084-trazzalabs-expo-tb2.mp4` |  🟢 *Pendiente: grabar la exposición (task `S4-18`) y agregar el enlace privado de Microsoft Stream.* |
 
 Además de los videos de exposición, el informe registra los videos de producto y de equipo: Needfinding Interviews (sección 2.2.2), Validation (sección 5.3.2), About-the-Product (sección 5.4) y About-The-Team (sección Conclusiones).
@@ -8539,7 +8772,8 @@ Además de los videos de exposición, el informe registra los videos de producto
 
 ## Anexo B. Repositorio de Evidencias en OneDrive
 
-* **Repositorio en OneDrive:** [Carpeta de Evidencias del Proyecto - OneDrive](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221a132_upc_edu_pe/IgDr9W-rjfD6R4F16bVgbwlQAXA7A0IEX4jjZ5Jhltt6bY4?e=iPpsjB)
+* **Repositorio en OneDrive:** https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221a132_upc_edu_pe/IgDr9W-rjfD6R4F16bVgbwlQAXA7A0IEX4jjZ5Jhltt6bY4?e=iPpsjB
+* Url acortada: https://t.ly/RFft3
 
 <div style="page-break-after: always;"></div>
 
@@ -8549,8 +8783,8 @@ En este anexo se presentan las características, el contenido y los enlaces corr
 
 | Sección | Características del video | Sobre el contenido | Integración y entrega |
 |---|---|---|---|
-| **Needfinding Interviews** | **Cantidad:** 1 video consolidado.<br>**Nombre:** upc-pre-202620-1asi0730-8084-trazzalabs-needfinding-sprint-1.mp4<br>**Formato:** MP4.<br>**Duración:** 3 a 5 minutos por entrevista. | Entrevistas realizadas a representantes de los dos segmentos objetivo de Vigía, orientadas a identificar sus necesidades, problemas y oportunidades de mejora. | **Sección:** 2.2.2. Registro de entrevistas.<br>**Microsoft Stream:** Pendiente de enlace consolidado. |
+| **Needfinding Interviews** | **Cantidad:** 1 video consolidado.<br>**Nombre:** upc-pre-202620-1asi0730-8084-trazzalabs-needfinding-sprint-1.mp4<br>**Formato:** MP4.<br>**Duración:** 3 a 5 minutos por entrevista. | Entrevistas realizadas a representantes de los dos segmentos objetivo de Vigía, orientadas a identificar sus necesidades, problemas y oportunidades de mejora. | **Sección:** 2.2.2. Registro de entrevistas.<br>**Microsoft Stream:** t.ly/yPJiV |
 | **Prototypes Navigation** | **Cantidad:** 1 video por sprint aplicable.<br>**Nomenclatura:** upc-pre-202620-1asi0730-8084-trazzalabs-prototypenavigation-sprint-n.mp4 / upc-pre-202620-1asi0730-8084-trazzalabs-productnavigation-sprint-n.mp4<br>**Formato:** MP4.<br>**Duración:** 3 a 5 minutos por aplicación. | Demostración de los principales flujos de navegación del Landing Page y la Web Application, priorizando los procesos relacionados con el core business de Vigía. | **Secciones:** 4.5. Web Applications Prototyping y Execution Evidence for Sprint Review.<br>**Prototypes Navigation:** https://tinyurl.com/2btzqwvo<br><br>|
 | **Validation Interviews** | **Cantidad:** 1 video consolidado.<br>**Nombre:** upc-pre-202620-1asi0730-8084-trazzalabs-validation-sprint-4.mp4<br>**Formato:** MP4.<br>**Duración:** 3 a 5 minutos por entrevista. | Sesiones de validación realizadas con usuarios de ambos segmentos objetivo, quienes interactúan con la solución y proporcionan observaciones sobre su funcionalidad, usabilidad y experiencia de usuario. | **Sección:** 5.3.2. Registro de entrevistas.<br>**Microsoft Stream:** t.ly/gMqFx |
-| **About the Product** | **Cantidad:** 1 video.<br>**Nombre:** upc-pre-202620-1asi0730-8084-trazzalabs-about-the-product-sprint-4.mp4<br>**Formato:** MP4.<br>**Duración:** 1 a 3 minutos. | Presentación promocional de Vigía, destacando su modelo de negocio, funcionalidades, beneficios, escenas de interacción con el producto y testimonios de usuarios de ambos segmentos objetivo. | **Sección:** 5.4. Video About-the-Product.<br>**YouTube (versión AV2):** https://youtu.be/RjaLFXTpLvg<br>**Microsoft Stream:** Pendiente de URL corta de la versión final.<br>**Integración:** Landing Page. |
-| **About the Team** | **Cantidad:** 1 video.<br>**Nombre:** upc-pre-202620-1asi0730-8084-trazzalabs-about-the-team-sprint-4.mp4<br>**Formato:** MP4.<br>**Duración:** 5 minutos de retrospectiva grupal y 1 minuto por integrante. | Presentación del proceso de trabajo colaborativo, actividades realizadas, testimonios individuales, logros alcanzados y desarrollo de las competencias correspondientes al Student Outcome. | **Sección:** Conclusiones – Video About-the-Team.<br>**YouTube (versión AV2):** https://youtu.be/8jhRrFqgy-8<br>**Microsoft Stream:** Pendiente de URL corta de la versión final.<br>**Integración:** Landing Page. |
+| **About the Product** | **Cantidad:** 1 video.<br>**Nombre:** upc-pre-202620-1asi0730-8084-trazzalabs-about-the-product-sprint-4.mp4<br>**Formato:** MP4.<br>**Duración:** 1 a 3 minutos. | Presentación promocional de Vigía, destacando su modelo de negocio, funcionalidades, beneficios, escenas de interacción con el producto y testimonios de usuarios de ambos segmentos objetivo. | **Sección:** 5.4. Video About-the-Product.<br>**YouTube:** https://youtu.be/RjaLFXTpLvg |
+| **About the Team** | **Cantidad:** 1 video.<br>**Nombre:** upc-pre-202620-1asi0730-8084-trazzalabs-about-the-team-sprint-4.mp4<br>**Formato:** MP4.<br>**Duración:** 5 minutos de retrospectiva grupal y 1 minuto por integrante. | Presentación del proceso de trabajo colaborativo, actividades realizadas, testimonios individuales, logros alcanzados y desarrollo de las competencias correspondientes al Student Outcome. | **Sección:** Conclusiones – Video About-the-Team.<br>**YouTube :** https://youtu.be/8jhRrFqgy-8<br> |
