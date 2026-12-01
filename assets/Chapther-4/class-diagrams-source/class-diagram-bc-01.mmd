@@ -1,0 +1,28 @@
+classDiagram
+    direction TB
+    class IContactRequestRepository {
+        <<interface>>
+        +AddAsync(request: ContactRequest) void
+        +FindByIdAsync(id: long) ContactRequest?
+        +FindByRequestIdAsync(requestId: string) ContactRequest?
+        +ListAsync() ContactRequest[*]
+    }
+    class ContactRequest {
+        <<Aggregate Root>>
+        +StatusReceived: string = RECEIVED
+        +Id: long
+        +RequestId: string?
+        +FullName: string
+        +CompanyName: string
+        +Email: string
+        +Phone: string?
+        +Segment: string
+        +Plan: string?
+        +Message: string
+        +Locale: string
+        +Status: string
+        +CreatedAtUtc: DateTime
+        +ContactRequest(requestId, fullName, companyName, ...)
+        +MatchesPayload(fullName, companyName, email, ...) bool
+    }
+    IContactRequestRepository "1" ..> "0..*" ContactRequest : persists

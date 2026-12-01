@@ -1,0 +1,104 @@
+classDiagram
+    direction TB
+    class IVehicleRepository {
+        <<interface>>
+        +FindByLicensePlateAsync(licensePlate: string) Vehicle?
+        +FindByGpsDeviceIdAsync(gpsDeviceId: string) Vehicle?
+        +ListByGpsPairedStatusAsync(isGpsPaired: bool) Vehicle[*]
+        +ListByCompanyIdAsync(companyId: string) Vehicle[*]
+    }
+    class IGeofenceRepository {
+        <<interface>>
+        +FindByCompanyAndSiteAsync(companyId: string, ...) Geofence?
+        +AddForSiteAsync(geofence: Geofence) void
+        +FindBySiteIdAsync(siteId: string) Geofence?
+        +ListByTypeAsync(type: GeofenceType) Geofence[*]
+        +ListByCompanyIdAsync(companyId: string) Geofence[*]
+    }
+    class Vehicle {
+        <<Aggregate Root>>
+        +Id: int
+        +CompanyId: string
+        +LicensePlate: LicensePlate
+        +Brand: string
+        +Model: string
+        +MaxCapacityTons: VehicleCapacity
+        +GpsDeviceId: string?
+        +CurrentPos: Location?
+        +PositionReportedAt: DateTimeOffset?
+        +PositionVersion: long
+        +CreatedAt: DateTimeOffset?
+        +UpdatedAt: DateTimeOffset?
+        +Vehicle(companyId, licensePlate, brand, model, ...)
+        +PairGpsDevice(deviceId: string) void
+        +UnpairGpsDevice() void
+        +UpdatePosition(location: Location, ...) void
+        +ReserveTracking() void
+    }
+    class Geofence {
+        <<Aggregate Root>>
+        +Id: int
+        +CompanyId: string
+        +SiteId: string
+        +Name: string
+        +Type: GeofenceType
+        +CenterPoint: Location
+        +RadiusMeters: double
+        +CreatedAt: DateTimeOffset?
+        +UpdatedAt: DateTimeOffset?
+        +Geofence(companyId, siteId, name, type, centerPoint, ...)
+        +Contains(location: Location) bool
+        +UpdateBoundary(centerPoint: Location, ...) void
+    }
+    class GeofenceSiteRegistration {
+        <<Entity>>
+        +CompanyId: string
+        +SiteId: string
+        +GeofenceId: int
+        +Geofence: Geofence
+        +GeofenceSiteRegistration(geofence: Geofence)
+    }
+    class UnassociatedTelemetryEvent {
+        <<Entity>>
+        +Id: int
+        +GpsDeviceId: string
+        +Latitude: double
+        +Longitude: double
+        +ReportedAt: DateTimeOffset
+        +RegisteredAt: DateTimeOffset
+        +UnassociatedTelemetryEvent(gpsDeviceId: string, ...)
+    }
+    class LicensePlate {
+        <<Value Object>>
+        +Value: string
+        +LicensePlate(value: string)
+        +Normalize(plate: string) string
+        +ToString() string
+    }
+    class VehicleCapacity {
+        <<Value Object>>
+        +Tons: double
+        +VehicleCapacity(tons: double)
+        +ToString() string
+    }
+    class Location {
+        <<Value Object>>
+        +Latitude: double
+        +Longitude: double
+        +Location(latitude: double, longitude: double)
+        +GetDistanceTo(target: Location) double
+    }
+    class GeofenceType {
+        <<enumeration>>
+        Warehouse
+        JobSite
+    }
+    IVehicleRepository "1" ..> "0..*" Vehicle : manages
+    IGeofenceRepository "1" ..> "0..*" Geofence : manages
+    Vehicle "1" *-- "1" LicensePlate : identified by
+    Vehicle "1" *-- "1" VehicleCapacity : limited to
+    Vehicle "1" *-- "0..1" Location : last position
+    Geofence "1" *-- "1" Location : centered at
+    Geofence "0..*" --> "1" GeofenceType : classified as
+    GeofenceSiteRegistration "0..1" --> "1" Geofence : reserves site for
+    UnassociatedTelemetryEvent ..> Location : reported at

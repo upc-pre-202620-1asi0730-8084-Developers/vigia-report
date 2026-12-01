@@ -1,0 +1,120 @@
+erDiagram
+    orders {
+        int id PK
+        varchar code UK
+        datetime created_at "NULL"
+        date date
+        varchar main_material
+        varchar observations
+        varchar priority
+        varchar project_name
+        int requester_account_id "NULL"
+        varchar requester_name
+        varchar status
+        datetime updated_at "NULL"
+    }
+    order_items {
+        int id PK
+        varchar material
+        varchar observation
+        int order_id FK
+        int quantity
+        varchar unit
+    }
+    order_attached_files {
+        int id PK
+        varchar name
+        int order_id FK
+        bigint size
+        varchar type
+    }
+    order_timeline_events {
+        int id PK
+        datetime event_date
+        varchar description
+        int order_id FK
+        varchar title
+        varchar user
+    }
+    dispatches {
+        int id PK
+        varchar address
+        datetime created_at "NULL"
+        varchar created_by
+        datetime creation_date
+        date departure_date
+        varchar dispatch_type
+        varchar estimated_time
+        varchar internal_reference UK
+        varchar observations
+        varchar priority
+        varchar project_name
+        varchar related_order_id
+        varchar site_id
+        varchar status
+        datetime updated_at "NULL"
+        int vehicle_id "NULL"
+        varchar vehicle_plate "NULL"
+        bigint version
+    }
+    dispatch_items {
+        int id PK
+        varchar code
+        int dispatch_id FK
+        varchar material
+        varchar observation
+        int quantity
+        varchar unit
+    }
+    dispatch_timeline_events {
+        int id PK
+        datetime event_date
+        varchar description
+        int dispatch_id FK
+        varchar event_name
+        varchar user
+    }
+    dispatch_weighings {
+        int id PK
+        varchar cargo_fingerprint
+        varchar comparison_status
+        int dispatch_id FK
+        decimal expected_weight_kg "NULL"
+        varchar recorded_by
+        int recorded_by_account_id
+        varchar request_id "NULL"
+        decimal tolerance_kg "NULL"
+        int vehicle_id
+        varchar vehicle_plate
+        datetime weighed_at
+        decimal weight_kg
+    }
+    dispatch_delivery_guides {
+        int dispatch_id PK, FK
+        varchar address
+        varchar cargo_fingerprint
+        varchar carrier_name
+        varchar driver_name
+        decimal expected_weight_kg
+        varchar guide_number UK
+        datetime issued_at
+        varchar issued_by
+        int issued_by_account_id
+        longtext items_json
+        varchar project_name
+        varchar related_order_id
+        varchar request_id "NULL"
+        varchar site_id
+        decimal tolerance_kg
+        int vehicle_id
+        varchar vehicle_plate
+        int weighing_id
+        decimal weight_kg
+    }
+    dispatches ||--o| dispatch_delivery_guides : "dispatch_id"
+    dispatches ||--o{ dispatch_items : "dispatch_id"
+    dispatches ||--o{ dispatch_weighings : "dispatch_id"
+    orders ||--o{ order_attached_files : "order_id"
+    orders ||--o{ order_items : "order_id"
+    orders ||--o{ order_timeline_events : "order_id"
+    dispatches ||--o{ dispatch_timeline_events : "dispatch_id"

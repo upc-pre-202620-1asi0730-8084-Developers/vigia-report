@@ -1,0 +1,106 @@
+erDiagram
+    vehicles {
+        int id PK
+        varchar brand
+        varchar company_id
+        datetime created_at "NULL"
+        varchar gps_device_id UK "NULL"
+        varchar model
+        datetime position_reported_at "NULL"
+        bigint position_version
+        datetime updated_at "NULL"
+        double current_pos_latitude "NULL"
+        double current_pos_longitude "NULL"
+        varchar license_plate
+        double max_capacity_tons
+    }
+    geofences {
+        int id PK
+        varchar company_id
+        datetime created_at "NULL"
+        varchar name
+        double radius_meters
+        varchar site_id
+        varchar type
+        datetime updated_at "NULL"
+        double center_latitude
+        double center_longitude
+    }
+    geofence_site_registrations {
+        varchar company_id PK
+        varchar site_id PK
+        int geofence_id FK
+    }
+    unassociated_telemetry_events {
+        int id PK
+        varchar gps_device_id
+        double latitude
+        double longitude
+        datetime registered_at
+        datetime reported_at
+    }
+    routes {
+        int id PK
+        datetime arrived_at "NULL"
+        datetime created_at "NULL"
+        int destination_geofence_id
+        double deviation_threshold_meters
+        varchar dispatch_id UK
+        datetime estimated_arrival
+        varchar origin_name
+        datetime started_at
+        varchar status
+        int stop_threshold_minutes
+        datetime updated_at "NULL"
+        int vehicle_id
+        varchar vehicle_plate
+        bigint version
+        double destination_latitude
+        double destination_longitude
+        varchar destination_name
+        double destination_radius_meters
+    }
+    route_waypoints {
+        int id PK
+        double latitude
+        double longitude
+        int route_id FK
+        int sequence
+    }
+    telemetry_positions {
+        int id PK
+        double latitude
+        double longitude
+        datetime reported_at
+        int route_id FK
+        double speed_kmh
+    }
+    transit_alerts {
+        int id PK
+        datetime detected_at
+        double latitude "NULL"
+        double longitude "NULL"
+        datetime notified_at "NULL"
+        int route_id FK
+        varchar type
+        double value "NULL"
+    }
+    dispatch_trips {
+        int dispatch_id PK
+        int active_vehicle_id UK "NULL"
+        datetime departed_at
+        varchar end_reason "NULL"
+        datetime ended_at "NULL"
+        varchar gps_device_id
+        int origin_geofence_id
+        varchar request_fingerprint
+        char request_id
+        int route_id FK, UK
+        varchar started_by
+        int vehicle_id
+    }
+    geofences ||--o{ geofence_site_registrations : "geofence_id"
+    routes ||--o| dispatch_trips : "route_id"
+    routes ||--o{ route_waypoints : "route_id"
+    routes ||--o{ telemetry_positions : "route_id"
+    routes ||--o{ transit_alerts : "route_id"

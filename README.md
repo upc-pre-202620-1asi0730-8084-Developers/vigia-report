@@ -9,7 +9,7 @@ Informe del Trabajo Final del curso **1ASI0730 Aplicaciones Web** (UPC, ciclo 20
 | Informe | [vigia-report](https://github.com/upc-pre-202620-1asi0730-8084-Developers/vigia-report) | — |
 | Landing Page | [vigia-website](https://github.com/upc-pre-202620-1asi0730-8084-Developers/vigia-website) | https://upc-pre-202620-1asi0730-8084-developers.github.io/vigia-website/ |
 | Frontend Web Application | [vigia-web-application](https://github.com/upc-pre-202620-1asi0730-8084-Developers/vigia-web-application) | https://vigia-frontend-8084.web.app |
-| Web Services (RESTful API) | [vigia-platform](https://github.com/upc-pre-202620-1asi0730-8084-Developers/vigia-platform) | En desarrollo |
+| Web Services (RESTful API) | [vigia-platform](https://github.com/upc-pre-202620-1asi0730-8084-Developers/vigia-platform) | https://vigia-api-8084.northcentralus.cloudapp.azure.com |
 
 ## Integrantes
 
@@ -140,6 +140,7 @@ Informe del Trabajo Final del curso **1ASI0730 Aplicaciones Web** (UPC, ciclo 20
 - [Bibliografía](report/bibliografia/11-bibliografia.md)
 - [Anexo A. Videos de Exposiciones](annexes/99-anexo-videos-exposiciones.md)
 - [Anexo B. Repositorio de Evidencias en OneDrive](annexes/98-anexo-evidencias-onedrive.md)
+- [Anexo C. Indicaciones para secciones que incluyen Videos](annexes/97-anexo-indicaciones-videos.md)
 <!-- toc:end -->
 
 ## Generación del informe

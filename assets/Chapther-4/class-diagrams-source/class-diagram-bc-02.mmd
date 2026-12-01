@@ -1,0 +1,35 @@
+classDiagram
+    direction TB
+    class IUserAccountRepository {
+        <<interface>>
+        +FindAsync(id: int) UserAccount?
+        +FindByUsernameAsync(username: string) UserAccount?
+        +ListAsync() UserAccount[*]
+        +AddAsync(account: UserAccount) void
+    }
+    class UserAccount {
+        <<Aggregate Root>>
+        +Id: int
+        +CompanyId: string
+        +Username: string
+        +NormalizedUsername: string
+        +PasswordHash: string
+        +FullName: string
+        +Email: string
+        +Phone: string
+        +Role: string
+        +Timezone: string
+        +CreatedAt: DateTimeOffset?
+        +UpdatedAt: DateTimeOffset?
+        +UserAccount(username: string, fullName: string, ...)
+        +SetPasswordHash(passwordHash: string) void
+        +UpdateProfile(fullName: string, email: string, ...) void
+    }
+    class UserRoles {
+        <<static>>
+        +Admin: string = ADMIN
+        +WarehouseManager: string = WAREHOUSE_MANAGER
+        +SiteManager: string = SITE_MANAGER
+    }
+    IUserAccountRepository "1" ..> "0..*" UserAccount : manages
+    UserAccount "0..*" --> "1" UserRoles : is granted

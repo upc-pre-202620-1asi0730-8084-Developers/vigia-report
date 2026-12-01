@@ -72,6 +72,7 @@ const back = [
   path.join(REPORT, 'bibliografia', '11-bibliografia.md'),
   path.join(ROOT, 'annexes', '99-anexo-videos-exposiciones.md'),
   path.join(ROOT, 'annexes', '98-anexo-evidencias-onedrive.md'),
+  path.join(ROOT, 'annexes', '97-anexo-indicaciones-videos.md'),
 ];
 
 const ordered = [...front, ...chapterFiles, ...back];
@@ -171,7 +172,7 @@ Informe del Trabajo Final del curso **1ASI0730 Aplicaciones Web** (UPC, ciclo 20
 | Informe | [vigia-report](https://github.com/upc-pre-202620-1asi0730-8084-Developers/vigia-report) | — |
 | Landing Page | [vigia-website](https://github.com/upc-pre-202620-1asi0730-8084-Developers/vigia-website) | https://upc-pre-202620-1asi0730-8084-developers.github.io/vigia-website/ |
 | Frontend Web Application | [vigia-web-application](https://github.com/upc-pre-202620-1asi0730-8084-Developers/vigia-web-application) | https://vigia-frontend-8084.web.app |
-| Web Services (RESTful API) | [vigia-platform](https://github.com/upc-pre-202620-1asi0730-8084-Developers/vigia-platform) | En desarrollo |
+| Web Services (RESTful API) | [vigia-platform](https://github.com/upc-pre-202620-1asi0730-8084-Developers/vigia-platform) | https://vigia-api-8084.northcentralus.cloudapp.azure.com |
 
 ## Integrantes
 

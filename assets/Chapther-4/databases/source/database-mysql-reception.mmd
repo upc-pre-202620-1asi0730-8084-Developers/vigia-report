@@ -1,0 +1,98 @@
+erDiagram
+    direction LR
+    receptions {
+        int id PK
+        datetime arrival_registered_at
+        varchar carrier_plate
+        datetime closed_at "NULL"
+        datetime created_at "NULL"
+        tinyint delivery_guide_received
+        varchar delivery_note_number "NULL"
+        varchar dispatch_id UK
+        varchar driver_name
+        tinyint is_physical_verification
+        tinyint material_good_condition
+        tinyint observations_recorded
+        tinyint quantity_verified
+        varchar receiver_notes "NULL"
+        varchar register_request_id "NULL"
+        int site_id
+        varchar site_name
+        varchar site_resident_name
+        varchar status
+        datetime updated_at "NULL"
+        varchar verified_by_user_id "NULL"
+        varchar verify_request_id "NULL"
+        bigint version
+        longtext signature_data "NULL"
+        datetime signature_signed_at "NULL"
+        varchar signature_signed_by "NULL"
+        varchar discrepancy_description "NULL"
+        varchar discrepancy_reason "NULL"
+        datetime discrepancy_reported_at "NULL"
+        varchar discrepancy_severity "NULL"
+        tinyint checklist_delivery_note_ok "NULL"
+        tinyint checklist_scale_calibrated "NULL"
+        tinyint checklist_seal_intact "NULL"
+        varchar checklist_remarks "NULL"
+        double scale_gross_weight_kg "NULL"
+        double scale_tare_weight_kg "NULL"
+        datetime scale_weighed_at "NULL"
+        varchar scale_weighing_slip_number "NULL"
+    }
+    reception_items {
+        int id PK
+        varchar comments "NULL"
+        double dispatched_quantity
+        tinyint is_verified
+        varchar material_id
+        varchar material_name
+        double received_quantity
+        int reception_id FK
+        varchar unit
+    }
+    reception_evidences {
+        int id PK
+        datetime attached_at
+        varchar description
+        varchar evidence_type
+        varchar file_url
+        int reception_id FK
+    }
+    stored_evidence_files {
+        char id PK
+        mediumblob content
+        varchar content_type
+        int evidence_id FK, UK
+        varchar file_name
+        varchar fingerprint
+        int reception_id FK
+        char request_id
+        varchar sha256
+        datetime uploaded_at
+        int uploaded_by_account_id
+    }
+    discrepancy_cases {
+        int id PK
+        varchar case_number UK
+        datetime closed_at "NULL"
+        varchar determined_liability
+        varchar dispatch_id
+        datetime opened_at
+        varchar reception_id
+        varchar resolution_summary "NULL"
+        varchar status
+    }
+    discrepancy_case_events {
+        int id PK
+        varchar description
+        int discrepancy_case_id FK
+        datetime occurred_at
+        varchar stage
+        varchar title
+    }
+    discrepancy_cases ||--o{ discrepancy_case_events : "discrepancy_case_id"
+    reception_evidences ||--o| stored_evidence_files : "evidence_id"
+    receptions ||--o{ stored_evidence_files : "reception_id"
+    receptions ||--o{ reception_evidences : "reception_id"
+    receptions ||--o{ reception_items : "reception_id"
