@@ -1,0 +1,113 @@
+classDiagram
+    direction TB
+    class IReceptionRepository {
+        <<interface>>
+        +FindByDispatchIdAsync(dispatchId: string) Reception?
+        +ListBySiteIdAsync(siteId: int) Reception[*]
+        +ListUpcomingArrivalsAsync() Reception[*]
+    }
+    class Reception {
+        <<Aggregate Root>>
+        +Id: int
+        +DispatchId: string
+        +CarrierPlate: string
+        +DriverName: string
+        +SiteId: int
+        +SiteName: string
+        +SiteResidentName: string
+        +Status: ReceptionStatus
+        +ArrivalRegisteredAt: DateTimeOffset
+        +ScaleWeight: ScaleWeight?
+        +Checklist: ReceptionChecklist?
+        +DigitalSignature: DigitalSignature?
+        +Discrepancy: DiscrepancyDetails?
+        +DeliveryNoteNumber: string?
+        +ReceiverNotes: string?
+        +ClosedAt: DateTimeOffset?
+        +VerifiedByUserId: string?
+        +IsPhysicalVerification: bool
+        +MaterialGoodCondition: bool
+        +QuantityVerified: bool
+        +DeliveryGuideReceived: bool
+        +ObservationsRecorded: bool
+        +Version: long
+        -_items: ReceptionItem[*]
+        -_evidences: ReceptionEvidence[*]
+        +AddItem(materialId, materialName, unit, ...) ReceptionItem
+        +ConfirmReceipt(deliveryNoteNumber, scaleWeight, ...) void
+        +VerifyMaterial(materialId: string, ...) void
+        +RecordConformity(complianceNotes: string?) void
+        +ReportDiscrepancy(reason: string, ...) void
+        +AttachEvidence(evidenceType: string, ...) ReceptionEvidence
+        +Reject(reason: string) void
+        +BeginPhysicalVerification(guide: string, ...) void
+        +SavePhysicalChecklist(goodCondition, ...) void
+        +CompletePhysicalVerification(goodCondition, ...) void
+        -EnsureNotClosed() void
+    }
+    class ReceptionItem {
+        <<Entity>>
+        +Id: int
+        +ReceptionId: int
+        +MaterialId: string
+        +MaterialName: string
+        +Unit: string
+        +DispatchedQuantity: double
+        +ReceivedQuantity: double
+        +IsVerified: bool
+        +Comments: string?
+        +Verify(receivedQuantity: double, comments: string?) void
+    }
+    class ReceptionEvidence {
+        <<Entity>>
+        +Id: int
+        +ReceptionId: int
+        +EvidenceType: string
+        +FileUrl: string
+        +Description: string
+        +AttachedAt: DateTimeOffset
+    }
+    class ScaleWeight {
+        <<Value Object>>
+        +GrossWeightKg: double
+        +TareWeightKg: double
+        +WeighingSlipNumber: string
+        +WeighedAt: DateTimeOffset
+    }
+    class ReceptionChecklist {
+        <<Value Object>>
+        +IsSealIntact: bool
+        +IsDeliveryNotePhysicalOk: bool
+        +IsScaleCalibrated: bool
+        +Remarks: string?
+    }
+    class DigitalSignature {
+        <<Value Object>>
+        +SignatureData: string
+        +SignedBy: string
+        +SignedAt: DateTimeOffset
+    }
+    class DiscrepancyDetails {
+        <<Value Object>>
+        +Reason: string
+        +Description: string
+        +Severity: string
+        +ReportedAt: DateTimeOffset
+    }
+    class ReceptionStatus {
+        <<enumeration>>
+        UnitArrived
+        ReceiptConfirmed
+        MaterialVerified
+        ConformantClosed
+        DiscrepancyReported
+        Rejected
+    }
+    IReceptionRepository "1" ..> "0..*" Reception : manages
+    Reception "0..*" --> "1" ReceptionStatus : is in
+    Reception "1" *-- "1..*" ReceptionItem : verifies
+    Reception "1" *-- "0..*" ReceptionEvidence : attaches
+    Reception "1" *-- "0..1" ScaleWeight : weighed as
+    Reception "1" *-- "0..1" ReceptionChecklist : checked with
+    Reception "1" *-- "0..1" DigitalSignature : signed with
+    Reception "1" *-- "0..1" DiscrepancyDetails : reports
