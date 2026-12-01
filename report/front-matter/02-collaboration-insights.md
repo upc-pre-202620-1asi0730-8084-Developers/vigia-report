@@ -76,7 +76,7 @@ El siguiente cuadro resume los commits propios (sin commits de fusión) registra
 | Lopez, Leonardo | `LeonardoLopez138` / `Deiko-138` | 13 | 72 | Correcciones de la entrega AV2, anexo de evidencias, videos del Sprint 3, integración de ramas, Student Outcome, Collaboration Insights, evidencia del Sprint 4, reporte de participación y exportación del informe TB2 |
 | Cárdenas Huaman, Mathias Andree | `Usuario353` | 7 | 37 | Planificación del Sprint 4, wireflows, validación, heurísticas, conclusiones, evidencia de recepción y presentación TB2 |
 | Ramos Cerdán, Elías Daniel | `eliocerdan` | 7 | 50 | Sprint Goals 3 y 4, enlaces de videos de entrevistas, Registro de Versiones, bibliografía y anexos de videos |
-| Sandoval Cueto, Fabián Jesus | `FabianSandovalCueto` / `JFabianSandoval` | 0 | 24 | Sin commits en el informe al corte |
+| Sandoval Cueto, Fabián Jesús | `FabianSandovalCueto` / `JFabianSandoval` | 11 | 35 | Actualización de diagramas de clases, Sprint Backlog del Sprint 3, evidencias de ejecución y despliegue de los Sprints 3 y 4, documentación de servicios y consolidación del informe. |
 | Apaza Bocanegra, Elizabeth Noelia | `ApazaEN` | 0 | 48 | Sin asignación operativa en el Sprint 4 |
 
 Entre el 15 y el 28 de noviembre se fusionaron en `vigia-report` 7 Pull Requests (#29 a #35). Los analíticos de colaboración de la implementación del Sprint 4 se presentan en la sección 5.2.4.8.
@@ -85,10 +85,15 @@ Entre el 15 y el 28 de noviembre se fusionaron en `vigia-report` 7 Pull Requests
 
 ![Pull Requests de TB2 fusionados en vigia-report](../../assets/chapther-5/inshiths/tb2-report-pulls.png)
 
-**Figura 5.** Fragmentos del historial de commits de `vigia-report` (rama `develop`) del 15 al 29 de noviembre de 2026.
+**Figura 5.** Fragmentos del historial de commits de `vigia-report` (rama `develop`) del 15 al 30 de noviembre de 2026.
 
 ![Historial de commits de TB2 de vigia-report](../../assets/chapther-5/inshiths/tb2-report-commits.png)
 
 ![Historial de commits de vigia-report del 29 de noviembre de 2026](../../assets/chapther-5/inshiths/tb2-report-commits-2911.jpg)
 
-🟢 **Pendiente:** actualizar el cuadro y las capturas al cierre de la entrega, cuando se integren los aportes de las tasks `S4-08` a `S4-10` y `S4-16` a `S4-18`.
+![Historial de commits de vigia-report del 30 de noviembre de 2026](../../assets/chapther-5/inshiths/tb2-report-commits-3011.png)
+**Figura 6.** Métricas de colaboración del repositorio `vigia-report` obtenidas mediante GitHub Insights.
+
+La siguiente evidencia muestra la participación de los integrantes en la elaboración y actualización del informe del proyecto durante los últimos tres meses, incluyendo las contribuciones realizadas para la entrega TB2.
+
+![GitHub Contributors - Project Report](../../assets/front-matter/collaboration-insights/tb2-report-contributors.png)
