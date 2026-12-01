@@ -1,0 +1,62 @@
+classDiagram
+    direction TB
+    class IDiscrepancyCaseRepository {
+        <<interface>>
+        +ListAsync() DiscrepancyCase[*]
+        +FindByIdAsync(id: int) DiscrepancyCase?
+        +FindByIdWithEventsAsync(id: int) DiscrepancyCase?
+        +FindByIdForUpdateAsync(id: int) DiscrepancyCase?
+        +AddAsync(discrepancyCase: DiscrepancyCase) void
+    }
+    class DiscrepancyCase {
+        <<Aggregate Root>>
+        +Id: int
+        +DispatchId: string
+        +ReceptionId: string
+        +CaseNumber: string
+        +OpenedAt: DateTimeOffset
+        +ClosedAt: DateTimeOffset?
+        +Status: string
+        +DeterminedLiability: string
+        +ResolutionSummary: string?
+        -_events: DiscrepancyCaseEvent[*]
+        +DiscrepancyCase(dispatchId: string, ...)
+        +DetermineResponsibility(responsibility: string) void
+        +Close(resolutionSummary: string?) void
+    }
+    class DiscrepancyCaseEvent {
+        <<Entity>>
+        +Id: int
+        +DiscrepancyCaseId: int
+        +Stage: string
+        +Title: string
+        +Description: string
+        +OccurredAt: DateTimeOffset
+    }
+    class StoredEvidenceFile {
+        <<Entity>>
+        +Id: Guid
+        +ReceptionId: int
+        +EvidenceId: int
+        +Evidence: ReceptionEvidence
+        +RequestId: Guid
+        +Fingerprint: string
+        +Content: byte[]
+        +ContentType: string
+        +FileName: string
+        +Sha256: string
+        +UploadedByAccountId: int
+        +UploadedAt: DateTimeOffset
+    }
+    class ReceptionEvidence {
+        <<Entity>>
+        +Id: int
+        +ReceptionId: int
+        +EvidenceType: string
+        +FileUrl: string
+        +Description: string
+        +AttachedAt: DateTimeOffset
+    }
+    IDiscrepancyCaseRepository "1" ..> "0..*" DiscrepancyCase : manages
+    DiscrepancyCase "1" *-- "1..*" DiscrepancyCaseEvent : records
+    StoredEvidenceFile "1" --> "1" ReceptionEvidence : stores content of

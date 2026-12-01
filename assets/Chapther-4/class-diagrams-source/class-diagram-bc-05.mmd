@@ -1,0 +1,232 @@
+classDiagram
+    direction TB
+    class IOrderRepository {
+        <<interface>>
+        +FindByRequesterAsync(accountId: int) Order[*]
+        +FindByStatusAsync(status: OrderStatusType) Order[*]
+        +FindByCodeAsync(code: OrderCode) Order?
+        +ExistsByCodeAsync(code: OrderCode) bool
+    }
+    class IDispatchRepository {
+        <<interface>>
+        +FindByStatusAsync(status: DispatchStatus) Dispatch[*]
+        +FindByDepartureDateAsync(departureDate: DispatchApertureDate) Dispatch[*]
+        +FindByRelatedOrderIdAsync(relatedOrderId: RelatedOrderId) Dispatch[*]
+        +ExistsByInternalReferenceAsync(internalReference: InternalReference) bool
+    }
+    class Order {
+        <<Aggregate Root>>
+        +Id: int
+        +RequesterAccountId: int?
+        +Code: OrderCode
+        +ProjectName: ProjectName
+        +RequesterName: OrderRequesterName
+        +Status: OrderStatusType
+        +Priority: OrderPriorityType
+        +Date: OrderDate
+        +MainMaterial: OrderMainMaterial
+        +Observations: OrderObservation
+        -_items: OrderItem[*]
+        -_attachedFiles: OrderAttachedFile[*]
+        -_timeline: OrderTimelineEvent[*]
+        +CreatedAt: DateTimeOffset?
+        +UpdatedAt: DateTimeOffset?
+        +Order(command: CreateOrderCommand, createdAt: DateTime)
+        +AddAttachedFile(name, type, sizeInBytes, ...) void
+        +ChangeStatus(newStatus, performedBy, ...) void
+        -CanMoveTo(next: OrderStatusType) bool
+        -EnsureEditable() void
+        -AddTimelineEvent(title, user, description, date) void
+    }
+    class Dispatch {
+        <<Aggregate Root>>
+        +Id: int
+        +ProjectName: DispatchProjectName
+        +SiteId: DispatchSiteId
+        +Address: DispatchAddress
+        +DepartureDate: DispatchApertureDate
+        +EstimatedTime: DispatchEstimatedTime
+        +RelatedOrderId: RelatedOrderId
+        +DispatchType: DispatchType
+        +Priority: DispatchPriority
+        +Status: DispatchStatus
+        +CreatedBy: DispatchCreatedBy
+        +InternalReference: InternalReference
+        +VehicleId: VehicleId?
+        +VehiclePlate: VehiclePlate?
+        +DeliveryGuide: DispatchDeliveryGuide?
+        +Version: long
+        -_items: DispatchItem[*]
+        -_timeline: TimelineEvent[*]
+        -_weighings: DispatchWeighing[*]
+        +Dispatch(command: CreateDispatchCommand, ...)
+        +AddItem(command: AddDispatchItemCommand, ...) void
+        +RemoveItem(itemId: int, performedBy: string, ...) void
+        +AssignVehicle(vehicleId, vehiclePlate, ...) void
+        +RecordNetWeight(weightKg, ...) DispatchWeighing
+        +IsCurrent(weighing: DispatchWeighing) bool
+        +IssueDeliveryGuide(driverName, ...) DispatchDeliveryGuide
+        +ChangeStatus(newStatus, performedBy, ...) void
+        +Cancel(reason: string, performedBy: string, ...) void
+        -CanMoveTo(next: DispatchStatus) bool
+        -EnsureEditable() void
+        -CurrentCargoFingerprint() string
+    }
+    class OrderItem {
+        <<Entity>>
+        +Id: int
+        +OrderId: int
+        +Material: ItemsMaterial
+        +Quantity: ItemsQuantity
+        +Unit: ItemsUnitType
+        +Observation: ItemsObservation
+        +OrderItem(material, quantity, unit, observation)
+    }
+    class OrderAttachedFile {
+        <<Entity>>
+        +Id: int
+        +OrderId: int
+        +Name: AttachedFilename
+        +Type: AttachedFileType
+        +Size: AttachedFileSize
+        +OrderAttachedFile(name, type, sizeInBytes)
+    }
+    class OrderTimelineEvent {
+        <<Entity>>
+        +Id: int
+        +OrderId: int
+        +Title: TimeLineTitle
+        +User: TimeLineUser
+        +Description: TimeLineDescription
+        +Date: TimeLineDate
+        +OrderTimelineEvent(title, user, description, date)
+    }
+    class DispatchItem {
+        <<Entity>>
+        +Id: int
+        +DispatchId: int
+        +Code: Code
+        +Material: Material
+        +Quantity: MaterialQuantity
+        +Unit: UnitType
+        +Observation: ItemObservation
+        +DispatchItem(code, material, quantity, unit, observation)
+    }
+    class TimelineEvent {
+        <<Entity>>
+        +Id: int
+        +DispatchId: int
+        +Event: TimelineEventName
+        +User: TimelineEventUser
+        +Description: TimelineEventDescription
+        +Date: TimelineEventDate
+        +TimelineEvent(eventName, user, description, date)
+    }
+    class DispatchWeighing {
+        <<Entity>>
+        +Id: int
+        +DispatchId: int
+        +WeightKg: decimal
+        +ExpectedWeightKg: decimal?
+        +ToleranceKg: decimal?
+        +ComparisonStatus: WeightComparisonStatus
+        +VehicleId: int
+        +VehiclePlate: string
+        +CargoFingerprint: string
+        +WeighedAt: DateTimeOffset
+        +RecordedByAccountId: int
+        +RecordedBy: string
+        +RequestId: string?
+        +DispatchWeighing(weightKg, expectedWeightKg, ...)
+        -ValidateKg(value: decimal, allowZero: bool) void
+    }
+    class DispatchDeliveryGuide {
+        <<Entity>>
+        +DispatchId: int
+        +GuideNumber: string
+        +ProjectName: string
+        +SiteId: string
+        +Address: string
+        +RelatedOrderId: string
+        +DriverName: string
+        +CarrierName: string
+        +VehicleId: int
+        +VehiclePlate: string
+        +WeighingId: int
+        +WeightKg: decimal
+        +ExpectedWeightKg: decimal
+        +ToleranceKg: decimal
+        +CargoFingerprint: string
+        +ItemsJson: string
+        +Items: DeliveryGuideItem[*]
+        +IssuedAt: DateTimeOffset
+        +IssuedByAccountId: int
+        +IssuedBy: string
+        +RequestId: string?
+        +DispatchDeliveryGuide(dispatchId, projectName, siteId, ...)
+        +ValidateName(value: string?) string
+    }
+    class DeliveryGuideItem {
+        <<Value Object>>
+        +ItemId: int
+        +Code: string
+        +Material: string
+        +Quantity: int
+        +Unit: string
+    }
+    class OrderStatusType {
+        <<enumeration>>
+        Pending
+        UnderReview
+        Approved
+        Rejected
+    }
+    class OrderPriorityType {
+        <<enumeration>>
+        Low
+        Average
+        High
+    }
+    class DispatchStatus {
+        <<enumeration>>
+        Scheduled
+        InPreparation
+        InTransit
+        Completed
+        Cancelled
+    }
+    class DispatchType {
+        <<enumeration>>
+        DepartureToWork
+        Transfer
+        Return
+    }
+    class DispatchPriority {
+        <<enumeration>>
+        Low
+        Average
+        High
+    }
+    class WeightComparisonStatus {
+        <<enumeration>>
+        NotEvaluated
+        WithinTolerance
+        OutsideTolerance
+    }
+    IOrderRepository "1" ..> "0..*" Order : manages
+    IDispatchRepository "1" ..> "0..*" Dispatch : manages
+    Order "0..*" --> "1" OrderStatusType : is in
+    Order "0..*" --> "1" OrderPriorityType : prioritized as
+    Dispatch "0..*" --> "1" DispatchStatus : is in
+    Dispatch "0..*" --> "1" DispatchType : typed as
+    Dispatch "0..*" --> "1" DispatchPriority : prioritized as
+    Dispatch "0..*" --> "1" Order : fulfills
+    Order "1" *-- "1..*" OrderItem : requests
+    Order "1" *-- "0..*" OrderAttachedFile : attaches
+    Order "1" *-- "1..*" OrderTimelineEvent : logs
+    Dispatch "1" *-- "1..*" DispatchItem : loads
+    Dispatch "1" *-- "1..*" TimelineEvent : logs
+    Dispatch "1" *-- "0..*" DispatchWeighing : weighed by
+    Dispatch "1" *-- "0..1" DispatchDeliveryGuide : authorized by
+    DispatchWeighing "0..*" --> "1" WeightComparisonStatus : results in
+    DispatchDeliveryGuide "1" *-- "1..*" DeliveryGuideItem : lists

@@ -1,0 +1,133 @@
+classDiagram
+    direction TB
+    class IRouteRepository {
+        <<interface>>
+        +FindByIdWithDetailsAsync(id: int) TransitRoute?
+        +ListWithDetailsAsync(status: RouteStatus?) TransitRoute[*]
+        +ExistsByDispatchIdAsync(dispatchId: string) bool
+    }
+    class TransitRoute {
+        <<Aggregate Root>>
+        +Id: int
+        +Version: long
+        +Trip: DispatchTrip?
+        +DispatchId: string
+        +VehicleId: int
+        +VehiclePlate: string
+        +OriginName: string
+        +DestinationGeofenceId: int
+        +Destination: Destination
+        +Status: RouteStatus
+        +StartedAt: DateTimeOffset
+        +EstimatedArrival: DateTimeOffset
+        +ArrivedAt: DateTimeOffset?
+        +DeviationThresholdMeters: double
+        +StopThresholdMinutes: int
+        +TravelledDistanceMeters: double
+        -_waypoints: RouteWaypoint[*]
+        -_positions: TelemetryPosition[*]
+        -_alerts: TransitAlert[*]
+        +TransitRoute(dispatchId, vehicleId, vehiclePlate, ...)
+        +BindTrip(trip: DispatchTrip) void
+        +RegisterPosition(latitude: double, ...) TransitAlert[*]
+        +ReportSignalLost(detectedAt: DateTimeOffset) TransitAlert
+        +NotifyDestinationSite(alertId: int, ...) TransitAlert
+        +DistanceToPlannedPath(position: TelemetryPosition) double
+        +MinutesStoppedAt(index: int) double
+        +IsInsideDestination(position: TelemetryPosition) bool
+        +CloseTracking() void
+        -EnsureActive() void
+        -RaiseAlert(type, position, value, detectedAt) TransitAlert
+    }
+    class DispatchTrip {
+        <<Entity>>
+        +DispatchId: int
+        +RouteId: int
+        +Route: TransitRoute
+        +VehicleId: int
+        +ActiveVehicleId: int?
+        +GpsDeviceId: string
+        +OriginGeofenceId: int
+        +RequestId: Guid
+        +RequestFingerprint: string
+        +DepartedAt: DateTimeOffset
+        +StartedBy: string
+        +EndedAt: DateTimeOffset?
+        +EndReason: string?
+        +DispatchTrip(dispatchId, route, device, originId, ...)
+        +End(reason: string, at: DateTimeOffset) void
+    }
+    class RouteWaypoint {
+        <<Entity>>
+        +Id: int
+        +RouteId: int
+        +Sequence: int
+        +Latitude: double
+        +Longitude: double
+        ~RouteWaypoint(sequence: int, latitude: double, ...)
+    }
+    class TelemetryPosition {
+        <<Entity>>
+        +Id: int
+        +RouteId: int
+        +Latitude: double
+        +Longitude: double
+        +SpeedKmh: double
+        +ReportedAt: DateTimeOffset
+        ~TelemetryPosition(latitude, longitude, speedKmh, ...)
+        +MinutesUntil(later: TelemetryPosition) double
+    }
+    class TransitAlert {
+        <<Entity>>
+        +Id: int
+        +RouteId: int
+        +Type: TransitAlertType
+        +DetectedAt: DateTimeOffset
+        +Latitude: double?
+        +Longitude: double?
+        +Value: double?
+        +NotifiedAt: DateTimeOffset?
+        ~TransitAlert(type, detectedAt, latitude, longitude, value)
+        ~MarkAsNotified(notifiedAt: DateTimeOffset) void
+    }
+    class Destination {
+        <<Value Object>>
+        +Name: string
+        +Latitude: double
+        +Longitude: double
+        +RadiusMeters: double
+        +Destination(name: string, latitude: double, ...)
+    }
+    class GeoPoint {
+        <<Value Object>>
+        +Latitude: double
+        +Longitude: double
+        +DistanceTo(other: GeoPoint) double
+        +DistanceToSegment(start: GeoPoint, end: GeoPoint) double
+        -ToRadians(degrees: double) double
+    }
+    class RouteStatus {
+        <<enumeration>>
+        InTransit
+        Deviated
+        Stopped
+        SignalLost
+        Arrived
+    }
+    class TransitAlertType {
+        <<enumeration>>
+        RouteDeviation
+        ProlongedStop
+        SignalLost
+        SignalRecovered
+        GeofenceEntry
+    }
+    IRouteRepository "1" ..> "0..*" TransitRoute : manages
+    TransitRoute "0..*" --> "1" RouteStatus : is in
+    TransitRoute "1" *-- "0..1" DispatchTrip : bound to
+    TransitRoute "1" *-- "2..*" RouteWaypoint : follows
+    TransitRoute "1" *-- "0..*" TelemetryPosition : records
+    TransitRoute "1" *-- "0..*" TransitAlert : raises
+    TransitRoute "1" *-- "1" Destination : heads to
+    TransitRoute ..> GeoPoint : measures with
+    TransitAlert "0..*" --> "1" TransitAlertType : typed as
