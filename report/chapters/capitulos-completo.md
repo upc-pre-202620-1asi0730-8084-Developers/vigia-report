@@ -8542,19 +8542,19 @@ Esta sección presenta la evaluación consolidada de las **seis sesiones de vali
 
 El Video About-the-Product presenta Vigía a los visitantes del Landing Page y a los usuarios de la Web Application. Resume el modelo de negocio de Trazza Labs, las características y los beneficios del producto, e incluye escenas de interacción con la plataforma. El tono es cercano y directo, consistente con el tono de comunicación definido en la sección 4.1: transmite control y confianza sobre el recorrido de los materiales, sin tecnicismos innecesarios.
 
-**Contenido del video.** El video recorre primero el Landing Page de Vigía: los planes de suscripción (plan mensual y plan anual) y la sección del equipo de desarrollo con su video. A continuación muestra la Frontend Web Application: la creación de un nuevo despacho en el asistente de cuatro pasos (información, carga, transporte y confirmación), el registro de una unidad de transporte con su dispositivo GPS y el módulo Transporte y Flota con las unidades vinculadas y sin dispositivo.
+**Contenido del video.** El video recorre primero el Landing Page de Vigía: la propuesta de valor, los beneficios y la sección del equipo de desarrollo con su video. A continuación muestra la Frontend Web Application con el perfil de responsable de obra: la creación de la cuenta, las obras asignadas, el historial de actividad, la configuración del perfil y el registro de una recepción de materiales.
 
 **Figura 1.** Captura del Video About-the-Product.
 
-[![Video About-the-Product](../../assets/chapther-5/sprint-3/video-about-the-product.jpg)](https://youtu.be/RjaLFXTpLvg)
+[![Video About-the-Product](../../assets/chapther-5/sprint-4/video-about-the-product.png)](https://youtu.be/n6nyAkssriE)
 
 | Dato | Valor |
 |---|---|
-| Título en YouTube | About the product |
-| URL en YouTube (video incrustado en el Landing Page) | https://youtu.be/RjaLFXTpLvg |
-| Duración | 02:57 |
-| Visibilidad | No listado (se reproduce incrustado en el Landing Page) |
-| Nombre del archivo | `upc-pre-202620-1asi0730-8084-trazzalabs-about-the-product-sprint-3.mp4` |
+| Título en YouTube | Abouth the product |
+| URL en YouTube | https://youtu.be/n6nyAkssriE |
+| Duración | 02:19 |
+| Visibilidad | Público |
+| Nombre del archivo | `upc-pre-202620-1asi0730-8084-trazzalabs-about-the-product-sprint-4.mp4` |
 | URL en Microsoft Stream | [Ver video en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a649_upc_edu_pe/IQB__ddu4CywS6SBdHB_je02AZWzFba9oL3_uFOaRLG9f80) *(visible con cuenta UPC)* |
 
 El video está incrustado en la sección *Así funciona Vigía* del Landing Page, en el repositorio `vigia-website`, y su título se traduce al inglés mediante el selector de idioma.
@@ -8788,10 +8788,10 @@ Este anexo consolida, para cada entrega del proyecto, el enlace privado al video
 
 | Entrega | Nombre del archivo | Enlace (Microsoft Stream) |
 |---|---|---------------------------|
-| AV1 | `upc-pre-202620-1asi0730-8084-trazzalabs-expo-av1.mp4` | https://t.ly/_9JKL        |
-| TB1 | `upc-pre-202620-1asi0730-8084-trazzalabs-expo-tb1.mp4` | https://t.ly/yJChj        |
-| AV2 | `upc-pre-202620-1asi0730-8084-trazzalabs-expo-av2.mp4` | https://t.ly/COUlL        |
-| TB2 | `upc-pre-202620-1asi0730-8084-trazzalabs-expo-tb2.mp4` | https://t.ly/u5s19        |
+| AV1 | `upc-pre-202620-1asi0730-8084-trazzalabs-expo-av1.mp4` | https://lix.li/rTgUv        |
+| TB1 | `upc-pre-202620-1asi0730-8084-trazzalabs-expo-tb1.mp4` | https://lix.li/eQdyEd        |
+| AV2 | `upc-pre-202620-1asi0730-8084-trazzalabs-expo-av2.mp4` | https://lix.li/m69Zek        |
+| TB2 | `upc-pre-202620-1asi0730-8084-trazzalabs-expo-tb2.mp4` | https://lix.li/hZTihI        |
 
 Link TB2 Expo sin url acortado: https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a649_upc_edu_pe/IQCZyAjB_kPfT51_9yriGjR_AXfa6dI9VnjzC5YsZ7Cnqzs?e=Q3xEIm
 
@@ -8814,8 +8814,8 @@ En este anexo se presentan las características, el contenido y los enlaces corr
 
 | Sección | Características del video | Sobre el contenido | Integración y entrega |
 |---|---|---|---|
-| **Needfinding Interviews** | **Cantidad:** 1 video consolidado.<br>**Nombre:** upc-pre-202620-1asi0730-8084-trazzalabs-needfinding-sprint-1.mp4<br>**Formato:** MP4.<br>**Duración:** 3 a 5 minutos por entrevista. | Entrevistas realizadas a representantes de los dos segmentos objetivo de Vigía, orientadas a identificar sus necesidades, problemas y oportunidades de mejora. | **Sección:** 2.2.2. Registro de entrevistas.<br>**Microsoft Stream:** t.ly/yPJiV |
+| **Needfinding Interviews** | **Cantidad:** 1 video consolidado.<br>**Nombre:** upc-pre-202620-1asi0730-8084-trazzalabs-needfinding-sprint-1.mp4<br>**Formato:** MP4.<br>**Duración:** 3 a 5 minutos por entrevista. | Entrevistas realizadas a representantes de los dos segmentos objetivo de Vigía, orientadas a identificar sus necesidades, problemas y oportunidades de mejora. | **Sección:** 2.2.2. Registro de entrevistas.<br>**Microsoft Stream:** https://lix.li/KApUsA |
 | **Prototypes Navigation** | **Cantidad:** 1 video por sprint aplicable.<br>**Nomenclatura:** upc-pre-202620-1asi0730-8084-trazzalabs-prototypenavigation-sprint-n.mp4 / upc-pre-202620-1asi0730-8084-trazzalabs-productnavigation-sprint-n.mp4<br>**Formato:** MP4.<br>**Duración:** 3 a 5 minutos por aplicación. | Demostración de los principales flujos de navegación del Landing Page y la Web Application, priorizando los procesos relacionados con el core business de Vigía. | **Secciones:** 4.5. Web Applications Prototyping y Execution Evidence for Sprint Review.<br>**Prototypes Navigation:** https://tinyurl.com/2btzqwvo<br><br>|
-| **Validation Interviews** | **Cantidad:** 1 video consolidado.<br>**Nombre:** upc-pre-202620-1asi0730-8084-trazzalabs-validation-sprint-4.mp4<br>**Formato:** MP4.<br>**Duración:** 3 a 5 minutos por entrevista. | Sesiones de validación realizadas con usuarios de ambos segmentos objetivo, quienes interactúan con la solución y proporcionan observaciones sobre su funcionalidad, usabilidad y experiencia de usuario. | **Sección:** 5.3.2. Registro de entrevistas.<br>**Microsoft Stream:** t.ly/gMqFx |
-| **About the Product** | **Cantidad:** 1 video.<br>**Nombre:** upc-pre-202620-1asi0730-8084-trazzalabs-about-the-product-sprint-4.mp4<br>**Formato:** MP4.<br>**Duración:** 1 a 3 minutos. | Presentación promocional de Vigía, destacando su modelo de negocio, funcionalidades, beneficios, escenas de interacción con el producto y testimonios de usuarios de ambos segmentos objetivo. | **Sección:** 5.4. Video About-the-Product.<br>**YouTube:** https://youtu.be/RjaLFXTpLvg |
+| **Validation Interviews** | **Cantidad:** 1 video consolidado.<br>**Nombre:** upc-pre-202620-1asi0730-8084-trazzalabs-validation-sprint-4.mp4<br>**Formato:** MP4.<br>**Duración:** 3 a 5 minutos por entrevista. | Sesiones de validación realizadas con usuarios de ambos segmentos objetivo, quienes interactúan con la solución y proporcionan observaciones sobre su funcionalidad, usabilidad y experiencia de usuario. | **Sección:** 5.3.2. Registro de entrevistas.<br>**Microsoft Stream:** https://lix.li/xdfMzx |
+| **About the Product** | **Cantidad:** 1 video.<br>**Nombre:** upc-pre-202620-1asi0730-8084-trazzalabs-about-the-product-sprint-4.mp4<br>**Formato:** MP4.<br>**Duración:** 1 a 3 minutos. | Presentación promocional de Vigía, destacando su modelo de negocio, funcionalidades, beneficios, escenas de interacción con el producto y testimonios de usuarios de ambos segmentos objetivo. | **Sección:** 5.4. Video About-the-Product.<br>**YouTube:** https://youtu.be/n6nyAkssriE |
 | **About the Team** | **Cantidad:** 1 video.<br>**Nombre:** upc-pre-202620-1asi0730-8084-trazzalabs-about-the-team-sprint-4.mp4<br>**Formato:** MP4.<br>**Duración:** 5 minutos de retrospectiva grupal y 1 minuto por integrante. | Presentación del proceso de trabajo colaborativo, actividades realizadas, testimonios individuales, logros alcanzados y desarrollo de las competencias correspondientes al Student Outcome. | **Sección:** Conclusiones – Video About-the-Team.<br>**YouTube :** https://youtu.be/8jhRrFqgy-8<br> |
