@@ -79,7 +79,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <br><em>— AV1:</em> Documentó el Sprint Backlog y las evidencias de desarrollo, ejecución y despliegue del Sprint 1, dejando trazabilidad de las tareas cumplidas por el equipo.
             <br><em>— TB1:</em> Adaptándose ágilmente a la redistribución de tareas, completó la implementación frontend del Bounded Context "Gestión de Pedidos y Despacho", y alcanzó las metas de corrección estadística en el análisis de las entrevistas.
             <br><em>— AV2:</em> Cumplió su meta de pedidos y despachos en la rama <code>feature/Order-management-and-dispatch</code>, con 43 commits siguiendo Conventional Commits.
-            <br><em>— TB2:</em> Integró a <code>develop</code> 11 commits del Sprint 4 (5 en el API y 6 en la Web Application), con los que dejó implementadas la historia US-05 y la historia arrastrada TS-02, en revisión al corte, y registró 13 commits en el informe al 29 de noviembre, antes de la consolidación final.
+            <br><em>— TB2:</em> Integró a <code>develop</code> 11 commits del Sprint 4 (5 en el API y 6 en la Web Application), con los que completó la historia US-05, correspondiente a la emisión de guías de remisión y asignación de transportistas, y la historia TS-02, correspondiente al registro de pesaje de los materiales. Ambas historias fueron verificadas mediante pruebas HTTP locales y registradas como Done en el Sprint Backlog. Asimismo, registró 13 commits en el informe al 29 de noviembre, antes de la consolidación final.
           </li>
           <br>
           <li><strong>Ramos Cerdán, Elías Daniel</strong>
